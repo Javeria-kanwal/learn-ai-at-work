@@ -10,7 +10,7 @@ See Copperleaf's receivables work the way Part I of the book sees it. You place 
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
-> 🆓 **On the free route:** hand the task off by giving the complete instruction to a fresh ordinary chat with no other context, and mark it **simulated: not run unattended**.
+> 🆓 **On the free route:** you have no cloud project, so skip what instruction 5 marks *cloud run only* (the push and the branch review). Hand the task off by giving the complete instruction to a fresh ordinary chat with no other context, save its result yourself, and mark it **simulated: not run unattended**.
 
 ## Learn first
 
@@ -118,7 +118,14 @@ Make step-13-chatbots-to-ai-workers/work/where-it-lives.md: for each of the five
 
 Tomorrow, in the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `What did we find in the five briefs yesterday?` Then check what survived: the files, or the chat? Add what you found to `where-it-lives.md`.
 
-**5. Hand off one task.** Choose brief 3 ("what falls due this week") and hand it off so it runs without you watching: as a scheduled task, or as a cloud session on your GitHub fork if your plan has one. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, including how to review a cloud session's branch before you keep it. Write its instruction so it is complete on its own, and tell it to save its result as `work/hand-off-result.md` and to send nothing. Close the app or step away. When it is done, write `work/hand-off.md`: how you handed it off, where it ran, how long it took, and whether its result matched yours from brief 3. If a cloud session made a branch on your fork, review the file there before you bring it into your folder.
+**5. Hand off one task.** Choose brief 3 ("what falls due this week") and hand it off so it runs without you watching, as a scheduled task in your cloud project, `learn-ai-at-work-cloud`, which you set up in [step 5](../step-05-overnight-client-job/README.md):
+
+1. *Cloud run only.* In GitHub Desktop, commit what you have made so far in this step and click **Push origin**. A cloud run starts from a copy of your fork, so its branch then starts from the same files you have.
+2. In the cloud project's main chat, ask for a scheduled task that runs once, at a time you choose. Start your request the way step 5's prompt starts, so that the task is created inside the project. Write its instruction so it is complete on its own. Tell it to save its result as `step-13-chatbots-to-ai-workers/work/hand-off-result.md`, to send nothing, and to commit its work to a new branch and push that branch, without pushing to `main`, merging or opening a pull request.
+3. Close the app or step away.
+4. *Cloud run only.* When it is done, review the run's branch in GitHub Desktop before you keep it, then merge it into `main` ([Finding things in the apps](../step-00-readiness-check/README.md#a-job-that-runs-while-your-computer-is-off-a-cloud-session-and-its-branch) shows how).
+
+Then write `work/hand-off.md`: how you handed it off, where it ran, how long it took, and whether its result matched yours from brief 3.
 
 **6. Read a product announcement.** Find one recent announcement from Anthropic or OpenAI about agents or AI that "does work for you". Paste its link and:
 
