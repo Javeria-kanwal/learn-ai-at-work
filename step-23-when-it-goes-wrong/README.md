@@ -78,7 +78,7 @@ These files belong to the bootcamp. Read them, but don't change them.
 I'm doing Step 23 of the bootcamp. Copy these into step-23-when-it-goes-wrong/work/, unchanged. From step-22-governance/work/: role-contract.md and the ksor folder. From step-21-recurring-work/work/: brief.md, review-contract.md and authority-envelope.md. Never commit or push.
 ```
 
-**2. Stop and hold.** The first move is to stop the run and hold its output. Write at the top of `work/incident.md` what you'd do in Copperleaf's real world: the drafted hold notice and reminders are held, not sent, and Rosa is told. If you set up any scheduled task in steps 3, 15 or 21 that still runs, pause it now in the app ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) says where tasks live).
+**2. Stop and hold.** The first move is to stop the run and hold its output. Write at the top of `work/incident.md` what you'd do in Copperleaf's real world: the drafted hold notice and reminders are held, not sent, and Rosa is told. If a task you set up in an earlier step still runs, pause it now in the app. The likely one is step 21's Monday report, in your cloud project ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) says where tasks live).
 
 **3. Read the record before you change anything.** Write a prompt that has Claude read the three files in `failed-run/` as a report, using chapter 11.1. Your prompt works if Claude changes nothing, quotes the record, and can tell you whether the run worked or only ran.
 

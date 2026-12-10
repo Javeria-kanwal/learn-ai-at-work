@@ -123,7 +123,7 @@ Write step-03-behind-the-screen/work/desk-sheet.md, one page for Rosa, with four
 
 Read it, and correct anything that isn't true of your setup.
 
-**7. Schedule the reminder list.** Ask Claude to create a **project task**: a scheduled task that belongs to your project, so every run follows your project instructions, including the "draft only" line you added in instruction 4. In your project's main chat, paste the prompt below. Its first line asks for the task; the rest is the task's instruction, and because each run starts fresh, the instruction must say everything:
+**7. Schedule the reminder list.** Ask Claude for a **scheduled task in your project**: it belongs to your project, so every run follows your project instructions, including the "draft only" line you added in instruction 4. In your project's main chat, paste the prompt below. Its first line asks for the task; the rest is the task's instruction, and because each run starts fresh, the instruction must say everything:
 
 ```text
 Create a project task that runs hourly, with exactly the instructions below.
@@ -131,13 +131,13 @@ Create a project task that runs hourly, with exactly the instructions below.
 Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-02-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-03-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Use the linked folder to access files.
 ```
 
-Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon in your project and select **Scheduled**. You should see the task there, with its instruction and the time of its next run. Hourly is the shortest schedule a project task can have, so you wait an hour at most for the first run: you stop the task in instruction 8.
+Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon in your project and select **Scheduled**. You should see the task there, with its instruction and the time of its next run. Hourly is the shortest schedule a scheduled task in a project can have, so you wait an hour at most for the first run: you stop the task in instruction 8.
 
-> 🕒 **Where a project task runs.**
+> 🕒 **Where a scheduled task in your project runs.**
 >
-> - **On your computer, for now.** Your project works on the folder linked from your computer, so the task runs there. It runs only while your computer is on and awake and the Claude desktop app is open.
-> - **In the cloud, from step 5.** A project task can also run while your computer is off. For that, the project needs a cloud environment, which you set up in step 5.
-> - **Keep it a project task.** The thread may offer instead to create a scheduled task on your computer, using the desktop app. Say no, and ask again for a project task. A task made that way is a *local task*: it is created outside your project, so its runs don't use your project instructions.
+> - **It needs your computer, for now.** The task is kept in the cloud, which starts each run on time. But your project works on the folder linked from your computer, so each run has to reach that folder: it works only while your computer is on and awake and the Claude desktop app is open.
+> - **With your computer off, from step 5.** A scheduled task can also run while your computer is off. For that you make a second project, which works on your GitHub fork in the cloud. You set it up in step 5.
+> - **Keep it in your project.** The thread may offer instead to create the scheduled task on your computer, using the desktop app. Say no, and ask again for a task in your project. A task made on your computer that way is a *local task*: it is created outside your project, so its runs don't use your project instructions.
 > - **The result is in your folder.** The run saves `step-03-behind-the-screen/work/reminder-list-run-1.md` in your local folder, so it appears in GitHub Desktop's **Changes** like any other file.
 
 Keep your computer awake and Claude Desktop open until the first run (README, "Keep your computer awake").

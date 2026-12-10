@@ -147,7 +147,7 @@ The top row is set up once, in class 1. The bottom row repeats for every step, a
 
 1. **Fork the bootcamp.** Signed in to GitHub, open [panaversity/learn-ai-at-work](https://github.com/panaversity/learn-ai-at-work), click **Fork**, keep your own account as the owner and the name `learn-ai-at-work`, and click **Create fork**. You now have your own copy on GitHub.
 2. **Clone your fork to your computer.** In GitHub Desktop, choose **File → Clone Repository**, pick `<your-username>/learn-ai-at-work` (yours, not panaversity's), save it in your Documents folder, and click **Clone**. If asked how you'll use the fork, choose **For my own purposes**.
-3. **Create a Claude project on that folder.** In Claude Desktop, create a project called `learn-ai-at-work`, add your local folder and your GitHub fork to it, and paste the project instructions from Step 00, which include the rule *Never commit or push: I review, commit and push in GitHub Desktop.* (This needs Claude Pro; on a free account, attach files to an ordinary chat instead.)
+3. **Create a Claude project on that folder.** In Claude Desktop, create a project called `learn-ai-at-work`, link your local folder to it, and paste the project instructions from Step 00, which include the rule *Never commit or push: I review, commit and push in GitHub Desktop.* (This needs Claude Pro; on a free account, attach files to an ordinary chat instead.)
 
 **Then, for every step:**
 
@@ -242,14 +242,14 @@ Never present a simulated run as a live one, not even by leaving the label off: 
 | 4 | 05 | An overnight scheduled job | Start the job in an ordinary chat in the evening; do the morning check exactly as written | **simulated: not run unattended** on the pack |
 | 4 | 06 | A skill the team shares | Write `SKILL.md` as asked, then paste its steps at the top of a chat for the "with the skill" test | **simulated** on that test |
 | 4 | 07 | A skill for the month-end | Paste the skill's steps into an ordinary chat instead of adding the skill; the script, the run and the tests work as written | **simulated** |
-| 7 | 13 | Handing work off (a scheduled task or cloud session) | Give the complete instruction to a fresh ordinary chat with no other context | **simulated: not run unattended** |
+| 7 | 13 | Handing work off (a scheduled task in your cloud project) | Give the complete instruction to a fresh ordinary chat with no other context | **simulated: not run unattended** |
 | 10 | 19 | Project permissions, and the connectors on your account, to narrow | In instruction 4, list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead | Nothing: this is a real test of your own settings |
 | 10 | 20 | A separate project with only approved knowledge, and a connector | Put the five concepts in one zip, attach only that zip to a fresh chat with the project instructions pasted first, and run the tests there. Memory and incognito work on free plans | **simulated** in `project-setup.md` |
 | 11 | 21 | A scheduled job and a triggered job | Run each job by hand at its trigger: Monday at 7:00, and when you create the inbox file | **simulated** on both runs |
 | 12 | 24 | The job run in your project | Run it in a fresh chat with the brief, the Authority Envelope, the five concepts and the files the brief names attached. Without a ChatGPT run, write the transfer plan the step describes. The changed-data check is done the same way | Say so in `audit-pack.md` |
 | 13 | 26 | Projects, memory and skills in the feature drill (instruction 7) | Do the parts your plan allows; for the rest, explain how the feature works in Claude | **simulated** on those parts |
 
-**5. A worked example: class 11's Monday report.** On Pro, a scheduled task runs the Monday aged-debt report at 7:00 by itself, and its run history is your evidence. On the free route: at 7:00 on Monday, open a fresh chat, paste the project instructions, attach the files its job sheet (`work/jobs/monday-report.md`) names, and paste the job's instruction. Save the report where the step saves its runs, with the name it asks for, and make its first line *Simulated: run by hand at 7:00 on Monday in an ordinary chat.* Then check it with your review contract, exactly as a Pro student does. In `NOTES.md`, add: *Simulated. A real scheduled task would have run with nobody there; this shows the job and its checks work, not that it fires on time.*
+**5. A worked example: class 11's Monday report.** On Pro, a scheduled task in your cloud project runs the Monday aged-debt report at 7:00 by itself, and its run history is your evidence. On the free route: at 7:00 on Monday, open a fresh chat, paste the project instructions, attach the files its job sheet (`work/jobs/monday-report.md`) names, and paste the job's instruction. Save the report where the step saves its runs, with the name it asks for, and make its first line *Simulated: run by hand at 7:00 on Monday in an ordinary chat.* Then check it with your review contract, exactly as a Pro student does. In `NOTES.md`, add: *Simulated. A real scheduled task would have run with nobody there; this shows the job and its checks work, not that it fires on time.*
 
 **6. What it costs you in points.** A step's "Done in Claude" criterion gives 2 of its 3 points for a clearly labelled simulated run, and that is the only point the free route can cost. Every step can still score 9 of 10, and the pass mark is 7.
 
@@ -431,13 +431,13 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 - decide who can make a shared worker act, and approve a skill by name after testing it
 - build a month-end setup and judge it by its results
 
-**Deliverables:** `brief.md`, `statement-pack/` and `morning-check.md` (step 5); `channel-map.md`, `who-can-send.md`, the reminder-drafting `SKILL.md`, `skill-test.md` and `skill-approval.md` (step 6); the `month-end/` setup with its October report and skill, and `test-and-approval.md` (step 7); the Milestone 1 defence recording.
+**Deliverables:** `brief.md`, your `learn-ai-at-work-cloud` project, `statement-pack/` and `morning-check.md` (step 5); `channel-map.md`, `who-can-send.md`, the reminder-drafting `SKILL.md`, `skill-test.md` and `skill-approval.md` (step 6); the `month-end/` setup with its October report and skill, and `test-and-approval.md` (step 7); the Milestone 1 defence recording.
 
-**Description:** You brief and lock the overnight statement job and launch it before you leave; the morning check of every statement and reminder is done at home and committed. In class you map who can cause a send, test Ben's skill with and without it, and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
+**Description:** You write the brief, set up a cloud project on your fork, test its lock and schedule the overnight statement job before you leave; at home you review the run's branch, check every statement and reminder, get a second opinion, and merge it. In class you map who can cause a send, test Ben's skill with and without it, and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
 
-**In class:** step 5's brief and lock; all of step 6; step 7's setup and the October run; defence rehearsal. Everything done so far is committed before you leave; the overnight run is launched last. Before launching, turn on **Keep computer awake** in Claude Desktop (Settings, Desktop app) and keep the laptop's lid open.
+**In class:** step 5's brief, cloud project and lock; all of step 6; step 7's setup and the October run; defence rehearsal. Everything done so far is committed and pushed before you leave; the overnight run is scheduled last, in your cloud project, so it runs with your laptop off.
 
-**At home:** the morning check of step 5, then commit and push it the next morning; any of step 7's instructions 5 to 8 not finished; record defence 1 in one take.
+**At home:** step 5's branch review, morning check, second opinion and merge, then commit and push it the next morning; any of step 7's instructions 5 to 8 not finished; record defence 1 in one take.
 
 **Claude plan:** Pro for the overnight run and the two skills. Without Pro, they are run by hand and marked simulated.
 
@@ -531,7 +531,7 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **At home:** review the handed-off result; step 13's product announcement (instruction 6); step 14's feature choices and final test (instructions 5 and 6).
 
-**Claude plan:** Pro for the hand-off (a scheduled task or cloud session). Without Pro, it runs in a fresh chat, marked simulated.
+**Claude plan:** Pro for the hand-off (a scheduled task in your cloud project). Without Pro, it runs in a fresh chat, marked simulated.
 
 **Read before class 8** (at home; class 8 opens with a recall):
 
@@ -646,7 +646,7 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Deliverables:** `delegation-map.md`, `jobs/`, `runs/`, `initiative.md`, `note-for-the-team.md` and `get-paid-faster-plan.md` (step 21); `governance-record.md`, `de-identified/customers-for-analysis.csv`, `de-identify-check.md`, `ai-policy-for-the-bank.md` and `settings-check.md` (step 22); `incident.md`, `rerun/` and `transfer/` (step 23); the completed `role-contract.md`; the Milestone 5 defence recording.
 
-**Description:** This is the biggest class, so most of it is finished at home. You now write your own prompts from a goal and its checks, then compare with the example kept folded away. You set up the scheduled Monday report and the triggered payment check, each with its checks written first. In step 22 you rate six proposed uses, prepare customer data for analysis in line with a policy, plan the first hour after bank details are pasted into a chat by mistake, and write the policy for the bank. In step 23 you hold a failed run, read its record before changing anything, fix one thing, rerun and check. Then you try the same method on a job from another field, with made-up data. The class ends with defence rehearsals in pairs. The checking you learn: read the record before you change anything, and fix the cheapest cause first.
+**Description:** This is the biggest class, so most of it is finished at home. You now write your own prompts from a goal and its checks, then compare with the example kept folded away. You set up the scheduled Monday report and the triggered payment check in your cloud project, each with its checks written and pushed first, and review each run's branch before you merge it. In step 22 you rate six proposed uses, prepare customer data for analysis in line with a policy, plan the first hour after bank details are pasted into a chat by mistake, and write the policy for the bank. In step 23 you hold a failed run, read its record before changing anything, fix one thing, rerun and check. Then you try the same method on a job from another field, with made-up data. The class ends with defence rehearsals in pairs. The checking you learn: read the record before you change anything, and fix the cheapest cause first.
 
 **In class:** step 21 instructions 1 to 6, step 22 instructions 1 to 6, and step 23 instructions 1 to 6.
 

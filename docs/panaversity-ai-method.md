@@ -41,7 +41,7 @@ One idea sits under all five steps: **AI does most of the work, and a person dec
 You don't need every part of the method on day one. In [Step 00](../step-00-readiness-check/README.md) and step 1, do just this:
 
 1. Read Copperleaf's ask and say in one sentence what "done" means.
-2. Fork and clone the repo, and add the folder and your fork to a Claude project that is told never to commit or push.
+2. Fork and clone the repo, and link the folder to a Claude project that is told never to commit or push.
 3. In one thread, paste the step's prompt: it is your brief.
 4. Check the result yourself, as the step's **Check it** section shows.
 5. Read the changes in GitHub Desktop, then commit, tag and push them yourself.
@@ -92,7 +92,7 @@ Answer four questions in plain words:
 
 ## Step 2: Set up the environment
 
-A good setup gives Claude everything it needs and gives you a record of every change, so nothing reaches your work unseen. Your work lives in a Git repo, your fork. Claude edits the files in your folder, and you commit them. If you ever use a cloud session, Claude may commit to its own separate branch there. Either way, no change Claude makes becomes part of your work until you approve it: that is the *human in the loop*.
+A good setup gives Claude everything it needs and gives you a record of every change, so nothing reaches your work unseen. Your work lives in a Git repo, your fork. Claude edits the files in your folder, and you commit them. When a job runs in the cloud, in the second project you set up in step 5, Claude commits to its own separate branch there. Either way, no change Claude makes becomes part of your work until you approve it: that is the *human in the loop*.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/how-we-work-dark.png">
@@ -103,7 +103,7 @@ You set it up once, in [Step 00](../step-00-readiness-check/README.md), Part A, 
 
 1. **Fork the bootcamp repo** on GitHub. Your fork is where all your work goes.
 2. **Clone your fork** to your computer with GitHub Desktop. This folder is where the work happens.
-3. **Create a Claude project** and add both the folder and your GitHub fork to it. The fork lets a cloud session run a long job while your computer is off.
+3. **Create a Claude project** and link the folder to it. In step 5 you add a second project that works on your GitHub fork in the cloud, for a long job that runs while your computer is off.
 4. **Tell Claude never to commit or push,** in the project's instructions. Claude may read Copperleaf's files and save what it makes into the step's `work/` folder.
 5. **Brief Claude in the project's main chat;** its coordinator starts a thread for each step's work.
 6. **Optional: repeat the job in ChatGPT.** We recommend doing all the work in Claude. If you want practice in a second app, ChatGPT doesn't work on your folder, so you attach the files and save its result into `work/` yourself.
@@ -179,7 +179,7 @@ AI can be confidently wrong, so the last word belongs to a person. You decide wh
 1. **Check the facts against their sources.** Start with the list of anything Claude couldn't verify. Recompute a total or two yourself, as each step's **Check it** section shows.
 2. **Review any problems still open** from the grades and the second AI's review, and decide on each one.
 3. **Make the final formats a reader needs.** If Rosa needs a Word memo or a slide deck, have Claude make it from the Markdown, save it in `work/` beside its source, then open it as Rosa would and check that nothing was lost: tables, figures and page breaks.
-4. **Read the diff in GitHub Desktop,** including new files. Keep or discard each change, so you know exactly what you are accepting. If a cloud session did some of the work, read its branch the same way before you bring it into your work.
+4. **Read the diff in GitHub Desktop,** including new files. Keep or discard each change, so you know exactly what you are accepting. If a job in the cloud did some of the work, read its branch the same way before you bring it into your work.
 5. **Commit by hand** with a message that says what changed. If anything changed after Claude's final checks, check those parts again first. Then tag the commit `step-NN-done` and push it to your fork, as each step's **Keep it** section shows.
 
 **On a team** (at work, not in this bootcamp), your work goes on a separate branch, and the project owner reviews it in a pull request before it joins the main version. Never open a pull request to the bootcamp repo.
