@@ -140,7 +140,7 @@ In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (wo
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A brief says: "Summarise our customer complaints." The result is vague. Which part of the brief is most likely missing? *Choose one.*
 
@@ -212,10 +212,31 @@ In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (wo
 - **C.** Compare both against the brief's outcome and the source files
 - **D.** Merge the two after a person checks the parts where they agree
 
+**11.** Which line belongs in a brief, as a control rather than a method? *Choose one.*
+
+- **A.** "First open the file, then sort it by date, then total each month"
+- **B.** "Hold any invoice over 5,000 for the finance manager's approval"
+- **C.** "Think step by step, and take your time before you answer me"
+- **D.** "You are an expert accounts clerk with twenty years of experience"
+
+**12.** A brief worked well in a long chat. Why test it again in a fresh chat? *Choose one.*
+
+- **A.** A fresh chat uses a newer model, so its result is a fairer test
+- **B.** A fresh chat is faster, so the brief can be tested many more times
+- **C.** A fresh chat has more room, so the brief can be made longer there
+- **D.** To show the brief carries all it needs, not the earlier turns
+
+**13.** A prompt for a client update keeps producing generic advice that could apply to anyone. What is the most likely cause? *Choose one.*
+
+- **A.** It gives too little context about the situation, data and reader
+- **B.** The model's effort setting is too low for a client-facing piece of work
+- **C.** It lacks a line telling Claude to avoid being generic in its answer
+- **D.** The chat is too long, so the model has stopped reading the prompt
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. C.** A vague result usually means the outcome wasn't defined. Context (A), format (B) and constraints (D) matter, but without a "done when" sentence Claude doesn't know what finished looks like. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
@@ -236,6 +257,12 @@ In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (wo
 **9. B.** Decompose with a check between stages. A check only at the end (A) lets early errors spread, the start (C) comes before there is anything to check, and a daily check (D) isn't tied to the stages. *Domain 4: Workflow Design and Integration. Read:* [5.3 Decompose complex requests](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/decompose/)
 
 **10. C.** Judge both against the brief and the sources. Trust (A), detail (B) and agreement, even when a person checks it (D), aren't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [5.4 Run the brief in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/both-ai-vendors/)
+
+**11. B.** A brief states controls (limits, approvals, what never happens) and leaves the method to the worker. Step-by-step instructions (A) are method, and a thinking request (C) or a persona (D) doesn't control anything. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**12. D.** In a long chat, earlier turns may be doing work the brief should do; a fresh chat proves the brief stands alone. The model (A), speed (B) and room (C) aren't the reason. *Domain 1: Task Definition and Prompting. Read:* [5.2 Iterate: change the part that failed](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/iterate/)
+
+**13. A.** Generic output usually means generic input: name the situation, the source data and the reader. Effort (B) doesn't add facts, a request not to be generic (C) still gives none, and a long chat (D) isn't the usual cause. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
 
 </details>
 

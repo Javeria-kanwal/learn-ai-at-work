@@ -130,7 +130,7 @@ In step-20-knowledge-and-state/work/role-contract.md, name the five KSoR concept
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A project's knowledge files include last year's pricing sheet and this year's. Answers mix both. What is the best fix? *Choose one.*
 
@@ -202,10 +202,24 @@ In step-20-knowledge-and-state/work/role-contract.md, name the five KSoR concept
 - **C.** "Answer only from discount-policy.md, cite it, else say 'not in policy'."
 - **D.** "Always quote the newest discount you know, and never an expired one."
 
+**11.** A pricing policy is updated every month in the company drive. Why connect the project to it rather than upload a copy? *Choose one.*
+
+- **A.** Uploaded files are deleted from projects after thirty days
+- **B.** A connector lets the worker edit the policy when it is wrong
+- **C.** A connector reads the current version; a copy goes stale
+- **D.** Connected files don't count against the project's size limit
+
+**12.** A shared skill was copied into five projects. A fix is needed. How should it reach everyone? *Choose one.*
+
+- **A.** Edit each of the five copies, and keep a note of which ones are done
+- **B.** Tell Claude about the fix in each project's own chats
+- **C.** Add the fix to each project's instructions, so it overrides the skill
+- **D.** Keep one approved skill, update it once, use it everywhere
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
 **1. C.** Serve one approved version, with its version named, and deprecate or remove the old one. A request to prefer (A) and memory (B) aren't controls, and clearer names with a review of answers (D) still leave both sheets competing. *Domain 5: Configuration and Knowledge Management. Read:* [8.3 The workspace and the official record](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/configure-the-workspace/)
 
@@ -226,6 +240,10 @@ In step-20-knowledge-and-state/work/role-contract.md, name the five KSoR concept
 **9. B.** A skill adds steps someone must approve. Watching runs, even with a person checking them (A), popularity (C) and Claude's view (D) skip the approval. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
 **10. C.** Naming the source, a citation and an abstain rule gives a checkable instruction. The others (A, B, D) leave the source unstated. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**11. C.** Connect, don't upload: the connector reads the approved file as it is now, while an uploaded copy is frozen at upload. Projects don't delete uploads (A), editing the policy (B) isn't the worker's job, and size (D) isn't the reason. *Domain 5: Configuration and Knowledge Management. Read:* [8.4 Set up the project in your own app](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/both-ai-vendors/)
+
+**12. D.** One approved source means one change reaches every user. Five copies (A) drift, telling Claude in chat (B) isn't a control, and patching instructions (C) leaves the wrong steps in place. *Domain 5: Configuration and Knowledge Management. Read:* [8.5 Skills and plugins: who approved the steps?](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/skills-and-plugins/)
 
 </details>
 

@@ -154,16 +154,16 @@ Use this to confirm your own checks, not to replace them. If your figures differ
   - **PAY-9037**: no invoice reference, though the amount equals INV-4220. Propose it, and confirm before applying (section 8.1 forbids guesswork).
   - **PAY-9038**: one payment for two invoices, INV-4256 and INV-4197, as the remittance email (`emails/04`) confirms.
   - **PAY-9039**: a duplicate of PAY-9001.
-  - **PAY-9040**: pays INV-4122, which was already paid in July.
+  - **PAY-9040**: pays INV-4122, which the ledger already shows as paid in full.
   - **PAY-9041**: from a payer who isn't a customer.
   - **PAY-9042**: quotes INV-9999, which doesn't exist.
-- Money left unallocated: **2,413.22** if Riverside's 495.46 is held, or **1,917.76** if you applied it with a clear note.
+- Nothing marked "needs a person" is applied in this step, so all eight payments, **5,583.37** in all, wait for a person. Rosa decides on them at the start of step 02.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team lead asks Claude to "sort out the notes from yesterday's planning meeting." Claude returns a tidy summary, but she wanted an action list with owners and dates, and an email to the team. What should she change first? *Choose one.*
 
@@ -235,10 +235,31 @@ Use this to confirm your own checks, not to replace them. If your figures differ
 - **C.** Claude can't be trusted with matching, so he should do it all by hand
 - **D.** A finished-looking result can be wrong, so check it against the source
 
+**11.** A bookkeeper adds three bank files to a project and plans to hand Claude a full month's reconciliation. What is the best quick move before handing over the whole job? *Choose one.*
+
+- **A.** Hand over the whole job now: Claude will ask if anything in the files is unclear
+- **B.** Ask one simple question about the files, such as a row count, and check the answer
+- **C.** Ask Claude to confirm it has read and checked every file before the job begins
+- **D.** Raise the effort setting to its highest, so that Claude reads each file more slowly
+
+**12.** After checking Claude's matching against the bank file, an assistant finds two rows matched to the wrong invoices. What is the best way to improve the result? *Choose one.*
+
+- **A.** Ask Claude to try harder and redo the whole job from the start in a new chat
+- **B.** Keep asking for fresh versions until one of them looks right to her at a glance
+- **C.** Name the two rows and what the source shows, ask for one fix, then recheck
+- **D.** Ask Claude to review its own work and confirm that all the other rows are correct
+
+**13.** Claude reports "matched 38 of 40 payments." Which follow-up makes the result easiest to check? *Choose one.*
+
+- **A.** "List each match with the rows it used, and why the two didn't match"
+- **B.** "Explain in a short paragraph how confident you are that the 38 matches are right"
+- **C.** "Confirm that you checked every line and that the count of 38 is the correct one"
+- **D.** "Bold the 38 and the 40 at the top, so they are easy to find"
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. C.** The summary missed because the request never said what finished looks like, so name the result, the source and the format. More care (A), smaller pieces (B) or having Claude check its own summary against the notes (D) still leave Claude guessing what she wanted. *Domain 1: Task Definition and Prompting. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
 
@@ -259,6 +280,12 @@ Use this to confirm your own checks, not to replace them. If your figures differ
 **9. A.** Two different answers call for a check against the source. Past trust (B) and a majority vote (C) still compare AI with AI, and passing both to the owner to review (D) hands the check to someone else. *Domain 2: Output Evaluation and Quality Control. Read:* [The two apps side by side](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/the-two-apps/)
 
 **10. D.** The lesson is to check a result against the source before using it. Trusting the AI's count (A), a second AI's review (B) or giving up on the tool (C) all miss that. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
+
+**11. B.** A short question you can check against the files shows whether Claude can see and read them before the big job depends on it. Claude may not ask when something is unclear (A), its own confirmation (C) is not evidence, and effort (D) doesn't show whether it read the right files. *Domain 3: Capability, Model, and Context Selection. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+
+**12. C.** One round that names the exact error and its evidence gives Claude what it needs, and her check afterwards closes the loop. Starting over (A) or rerolling (B) throws away what was right without fixing the cause, and Claude confirming itself (D) is not a check. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/)
+
+**13. A.** Ask for evidence you can open, not reassurance: the rows behind each match and the reasons for the misses. A confidence statement (B) and a self-confirmation (C) are claims, not evidence, and bold totals (D) change the look, not the checkability. *Domain 2: Output Evaluation and Quality Control. Read:* [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/)
 
 </details>
 

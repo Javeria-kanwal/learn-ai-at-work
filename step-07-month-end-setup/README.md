@@ -69,7 +69,7 @@ You don't need to read code. You check a script the way an accountant checks a c
 I'm doing Step 07 of the bootcamp. Make two files, and nothing else yet:
 
 1. step-07-month-end-setup/work/month-end/instructions.md: standing instructions for Copperleaf's month-end receivables report. Inputs: copperleaf/invoices.csv, copperleaf/payments-week-44.csv, copperleaf/customers.csv, the policy, and work/month-end/corrections.csv. Rules: apply a payment only when payer, reference and amount match one open invoice exactly, or when corrections.csv confirms it (policy 8.1); hold everything else as unallocated; age every open invoice as of the run date; keep disputed invoices out of the bands; draft only, send nothing; say at the top which files and policy version were used.
-2. step-07-month-end-setup/work/month-end/corrections.csv, with the columns payment_id, invoice_no, confirmed_by, date and note, and no rows yet.
+2. step-07-month-end-setup/work/month-end/corrections.csv, with the columns payment_id, invoice_no, amount, confirmed_by, date and note, and one row for each payment Rosa approved in step-02-three-deliverables/work/my-checks.md under "Rosa's decisions" (one row for each invoice a payment pays), confirmed by Rosa on 2 November 2026.
 
 Show me both before saving. Never commit or push.
 ```
@@ -98,7 +98,7 @@ Run build_report.py with the run date 2026-11-02, the first working morning of N
 **6. Fix it by hand, then run again.** Riverside Deli's payment with the reference "OCT STATEMENT" was unallocated. Pretend Ben has now phoned Riverside, and they confirmed it pays INV-4220. Add one row to `work/month-end/corrections.csv` by asking Claude:
 
 ```text
-Add a row to corrections.csv: PAY-9037 pays INV-4220, confirmed by Ben by phone on 2 November 2026. Change nothing else.
+Add a row to corrections.csv: PAY-9037 pays INV-4220 in full (495.46), confirmed by Ben by phone on 2 November 2026. Change nothing else.
 ```
 
 Run the script again. Check that only what should change did: INV-4220 is no longer open, the 1 to 30 days band and the total open each fall by that amount, and the unallocated total falls by the same amount.
@@ -135,7 +135,7 @@ Before your correction, the October report shows the same figures as step 02 (to
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A finance manager wants the month-end report produced the same way every month. Which combination fits best? *Choose one.*
 
@@ -207,10 +207,31 @@ Before your correction, the October report shows the same figures as step 02 (to
 - **C.** Only the final report's layout: both parts were tested together
 - **D.** The summary's tone and length against the client's house style
 
+**11.** A charity corrected a wrong figure in its donor slides, but the report document still shows the old figure, and both reached the donor. Which setup prevents this? *Choose one.*
+
+- **A.** Fix each file wherever the error is found, and add a line about the change
+- **B.** Make every output from one checked set of figures, and fix errors there
+- **C.** Send the donor the corrected slides only, since the slides are what they read
+- **D.** Ask Claude each month to compare the document and the slides and log differences
+
+**12.** A grant letter says vehicle repairs are not "moving books." A van repair was counted as moving books anyway. Which check would have caught it? *Choose one.*
+
+- **A.** Claude totals the spreadsheet again and confirms the books figure is right
+- **B.** The chair reads the finished report carefully before writing "Approved"
+- **C.** A second AI reviews the slides for clarity and for any confusing wording
+- **D.** A person checks each payment's category against the grant letter's terms
+
+**13.** A charity's chair approves each monthly report by writing "Approved" in the team chat. What would make the approval stronger? *Choose one.*
+
+- **A.** Name the exact report version, its key figures and the date, on record
+- **B.** Add a thumbs-up and "looks good" in the team chat
+- **C.** Give the approval out loud in the monthly meeting, where all volunteers hear it
+- **D.** Approve "the monthly report" once for the whole year, to save time each month
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. C.** A recurring job needs a setup: a project, instructions, a skill and code for the arithmetic. Re-pasting the steps (A, D) depends on someone and drifts, and memory (B) isn't a procedure. *Domain 4: Workflow Design and Integration. Read:* [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
 
@@ -231,6 +252,12 @@ Before your correction, the October report shows the same figures as step 02 (to
 **9. D.** A named person who owns the report approves it; the AI doesn't approve its own setup (A). The client (B) receives the report, and IT (C) reviews access, not the report. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Lab: build the month-end](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/lab-build-the-month-end/)
 
 **10. B.** Check a script by its results on known inputs. Code isn't right just because it is code (A), and layout (C) or tone (D) doesn't test the figures. *Domain 2: Output Evaluation and Quality Control. Read:* [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/)
+
+**11. B.** Fix a mistake where it came from and remake every output from it, so they can't disagree. Fixing files one by one (A) is how they drifted apart, sending only the slides (C) leaves the wrong document out there, and comparing them monthly (D) finds drift after it has happened. *Domain 4: Workflow Design and Integration. Read:* [Final assessment: four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/)
+
+**12. D.** The error was in how a payment was classified, so the check must compare categories with the grant's definition, done by a person. Re-totalling (A) repeats the wrong category, reading the report (B) can't see the payment lines, and a clarity review (C) checks words, not classification. *Domain 2: Output Evaluation and Quality Control. Read:* [Final assessment: four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/)
+
+**13. A.** An approval should say exactly what was approved and sit where the team keeps its records, so it can't drift onto a later version. A chat reaction (B) and a spoken OK (C) leave no exact record, and a yearly approval (D) approves reports nobody has seen. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Final assessment: four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/)
 
 </details>
 

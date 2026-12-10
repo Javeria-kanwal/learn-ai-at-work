@@ -33,7 +33,7 @@ One idea sits under all five steps: **AI does most of the work, and a person dec
 | **1. Understand and define the problem** | Decide what you want, why it matters and how you will know it is done. | Before you start a step, read Copperleaf's ask, **What you will make** and the **Submission checklist**: they are the problem and the "done" test. In the step 24 capstone, you define the problem yourself, from your own role. |
 | **2. Set up the environment** | A safe place for the work that keeps every version, with Claude given only the access it needs. | Once, in [Step 00](../step-00-readiness-check/README.md), Part A, and [How we work](../README.md#how-we-work-local-first-human-in-the-loop) items 1 to 3: your fork, your local clone, a Claude project with the folder and the fork, and "never commit or push" in its instructions. Then you brief Claude in the project's main chat for each step, and its coordinator starts a thread for the work. |
 | **3. Write the four-part brief** | Outcome, context, format and constraints, with the checks the work must pass. | Until step 12, each step's prompts under **Do it with Claude** are briefs written for you: read each one before you paste it, so you know what "done" means. From step 13 you change them to fit (each step's 🧭 note says how far), in [step 17](../step-17-four-part-brief/README.md) you learn the four parts, from step 21 you write them, and in the capstone you write one for a task from your own role. |
-| **4. Improve the work with the Dr. Gilsdorf method** | Grade and improve the work in rounds toward 9.5 out of 10, run the checks, and get an independent review from a second AI. | You try it in [step 2](../step-02-three-deliverables/README.md) and do it in full in [step 4](../step-04-second-opinion/README.md). After that, use the [prompt below](#a-prompt-for-anything-you-write) on anything you write. The step's **Check it** section and checklist are the pass-or-fail checks. |
+| **4. Improve the work with the Dr. Gilsdorf method** | Grade and improve the work in rounds toward 9.5 out of 10, run the checks, and get an independent review from a second AI. | You learn it and do it in full in [step 4](../step-04-second-opinion/README.md#the-dr-gilsdorf-method). After that, use the [prompt below](#a-prompt-for-anything-you-write) on anything you write. The step's **Check it** section and checklist are the pass-or-fail checks. |
 | **5. Check and commit** | A person checks the final result, approves it and saves it as the official version. | Each step's **Check it** and **Keep it** sections: check the facts against Copperleaf's files, open any Word or slide file the job made, read the changes in GitHub Desktop, then commit, tag `step-NN-done` and push them yourself, and submit as [SUBMITTING.md](../SUBMITTING.md) says. |
 
 ## Your first time
@@ -46,7 +46,7 @@ You don't need every part of the method on day one. In [Step 00](../step-00-read
 4. Check the result yourself, as the step's **Check it** section shows.
 5. Read the changes in GitHub Desktop, then commit, tag and push them yourself.
 
-From step 2 you add the grading rounds and the second AI's review, and by step 4 you use all five steps.
+In step 2 you improve a doc yourself and with Claude, and in step 4 you add the grading rounds and the second AI's review, so from then on you use all five steps.
 
 ## Words you need
 
@@ -195,7 +195,7 @@ Here is [step 1](../step-01-first-whole-job/README.md), the first whole job, thr
 | **1. Define** | Read Copperleaf's ask: Rosa spends every Monday matching payments to invoices. Done when every payment is matched or listed, and a one-page summary tells Rosa what to do. |
 | **2. Set up** | Already done in Step 00. You open your Claude project's main chat for step 1. |
 | **3. Brief** | You read and paste the brief in instruction 6: it names the outcome (a matches file and a one-page summary), Copperleaf's payment, invoice and customer files, the credit policy as the source that wins, and where to save the result. |
-| **4. Improve** | If a check fails, you tell Claude exactly what is wrong and ask it to fix only that (instruction 10). Repeating the job in ChatGPT and comparing the results payment by payment is an optional second view. From step 2 on, you add the full grading rounds. |
+| **4. Improve** | If a check fails, you tell Claude exactly what is wrong and ask it to fix only that (instruction 10). Repeating the job in ChatGPT and comparing the results payment by payment is an optional second view. From step 4 on, you add the full grading rounds. |
 | **5. Check and commit** | You run **Check it** yourself: every payment there once, the total added up by you, five matches spot-checked. Then you read the diff, commit, tag `step-01-done` and push to your fork. |
 
 ## Rules that never change
@@ -222,8 +222,8 @@ Then ask a second AI to review it: open the same folder in Codex and tell it to 
 - [ ] You worked in your Claude project, and Claude didn't commit or push.
 - [ ] Every check in **Check it** and the checklist passes on the final version.
 - [ ] Each graded area reached 9.5, or you wrote down the gap.
-- [ ] From step 2 on, a second AI reviewed the work without Claude's grades, and Claude weighed its findings.
-- [ ] Any Word or slide file is made, opened and saved in `work/` beside its source.
+- [ ] From step 4 on, a second AI reviewed the work without Claude's grades, and Claude weighed its findings.
+- [ ] Any sheet, doc or slides are final before you save their copy, and the copy is opened and saved in `work/` beside its source.
 - [ ] You read the whole diff, committed it by hand, tagged `step-NN-done` and pushed it to your fork.
 - [ ] Your three reflection lines are in `NOTES.md`: what you learned, what was hard and how you got past it, and what you will learn next on your own ([how](take-charge-of-your-own-learning.md#after-each-step-reflect)).
 

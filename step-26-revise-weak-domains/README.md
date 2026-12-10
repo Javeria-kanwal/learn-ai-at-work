@@ -124,7 +124,7 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team's Claude answers drifted after a colleague replaced one knowledge file with an older copy. Instructions and skills are unchanged. Which fix is sized to the problem? *Choose one.*
 
@@ -196,10 +196,24 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 - **C.** Accept it, with a person reviewing the logged record for appeals
 - **D.** A person reviews and decides, and the case is recorded
 
+**11.** In most exam questions, one choice skips a check, one trusts the wrong thing and one goes too far. Which is usually right? *Choose one.*
+
+- **A.** The choice that does the most checks, whatever the size of the problem
+- **B.** The careful step that is sized to the problem in the scenario
+- **C.** The choice that hands the decision to the most senior person named
+- **D.** The quickest choice, since the exam rewards speed
+
+**12.** A learner missed four questions about data routes, spread across three chapters. How should they plan revision? *Choose one.*
+
+- **A.** Reread all three chapters in order, from the first page to the last
+- **B.** Redo the four missed questions until each answer is remembered
+- **C.** Group the misses by the guide's skill, revise, practise, retest
+- **D.** Move on to other domains, since four misses is a small number
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
 **1. B.** Find the layer that changed and fix that one. The instructions (A) and the model (C) didn't change, and rebuilding (D) goes too far. *Domain 5: Configuration and Knowledge Management. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
 
@@ -220,6 +234,10 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 **9. B.** Access follows the policy. An agreement (A) or a copy (C) shares without checking, and Claude's check (D) doesn't decide. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
 
 **10. D.** Decisions about people stay with people. Confidence (A), a second AI (B) and a record reviewed only for appeals (C) still leave the decision to the AI. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+
+**11. B.** The right answer is the careful step sized to the problem. More checks than the case needs (A) goes too far, escalating everything (C) skips judgment, and speed (D) often skips a check. *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
+
+**12. C.** Revise by skill, not by chapter: name the skill behind the misses, revise it, practise it in Claude, then test without help. Rereading (A) is slow and untargeted, memorizing answers (B) doesn't transfer, and ignoring a pattern (D) leaves the gap. *Domain 2: Output Evaluation and Quality Control. Read:* [The map: the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills)
 
 </details>
 

@@ -122,7 +122,7 @@ Fill in the two columns yourself.
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A recruiter asks Claude to draft interview questions while she adds her own and edits Claude's, back and forth. Which way of working is this? *Choose one.*
 
@@ -194,10 +194,24 @@ Fill in the two columns yourself.
 - **C.** Description
 - **D.** Delegation
 
+**11.** A team writes its 4D plan and commits it before the run. Why does the timing matter? *Choose one.*
+
+- **A.** So Claude can read the plan as its instructions while it runs the job
+- **B.** So the plan can be updated afterwards to match what the run produced
+- **C.** So the run can be compared with a plan made before seeing the result
+- **D.** So the plan is short enough to fit in the model's context window
+
+**12.** Before the full run, how can a team test that the Description line of its plan says what it means? *Choose one.*
+
+- **A.** Give it to a fresh chat with a small sample, and compare with the intent
+- **B.** Read it aloud and ask if anyone finds it confusing
+- **C.** Ask Claude in the same chat to rate the Description line out of ten for clarity
+- **D.** Run the full job, then judge the Description line by how the results turned out
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
 **1. D.** Thinking together on a task, back and forth, is augmentation. Automation (A) is the AI doing a described task, agency (B) is the AI working alone on tasks still to come, and delegation (C) is one of the 4Ds, not a way of working. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
 
@@ -218,6 +232,10 @@ Fill in the two columns yourself.
 **9. B.** Discernment is judging the result against something definite, and "does this look right?" has nothing to judge against. Description (A), Delegation (C) and Diligence (D) cover other parts of the job. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
 **10. D.** Deciding what the AI may do alone, and what goes to a person, is Delegation. The others are disclosure and sign-off (A), judging results (B) and describing the request (C). *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**11. C.** A plan fixed before the run is an honest yardstick; one written after drifts to fit the result (B). The plan is for the people (A), and length (D) isn't the reason. *Domain 4: Workflow Design and Integration. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
+
+**12. A.** A fresh chat with a small sample shows what the words alone produce, before the job depends on them. Reading it aloud (B) and a rating (C) are opinions about the words, and testing on the full run (D) is too late. *Domain 1: Task Definition and Prompting. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
 
 </details>
 

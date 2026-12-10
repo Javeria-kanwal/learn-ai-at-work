@@ -9,7 +9,7 @@ This guide is for students who take the bootcamp [Put AI Workers to Work](../REA
 
 Many AI courses teach people how to prompt. This bootcamp teaches you how to **delegate, manage, verify and govern** AI-enabled work: hand an AI a whole job, check what comes back against the facts, keep it inside its limits, and sign only what you have checked. That is a far more valuable skill over a working life than any prompt, and it is exactly what the exam's scenarios test.
 
-The exam practice is still extensive. Every step from 1 to 27 ends with **ten scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 270 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
+The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 15 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 329 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
 
 **Which exam?** PCAO-F is Panaversity's certification for this material. Anthropic's CCAO-F is currently open only to people who work at an organization in its Claude Partner Network, so many students book PCAO-F; class 13 explains both.
 
@@ -54,7 +54,7 @@ You don't need to read this whole guide now. Do these five things, and come back
 4. **Before each class, do its reading.** It is listed at the end of the class before it. If you are short of time, read the lesson marked **If you read only one** first.
 5. **When you are stuck,** follow the steps in [If you get stuck or fall behind](#if-you-get-stuck-or-fall-behind): ask Claude in your thread, then your study buddy, then the instructor.
 
-**Every class, in one line:** read at home, then in class do the work with Claude, check it against Copperleaf's files, have a classmate check it, and commit and push before you leave. At home, finish the step, do the book's Check yourself round and the ten practice questions without AI, and write your reflection in NOTES.md.
+**Every class, in one line:** read at home, then in class do the work with Claude, check it against Copperleaf's files, have a classmate check it, and commit and push before you leave. At home, finish the step, do the book's Check yourself round and the step's practice questions without AI, and write your reflection in NOTES.md.
 
 **Contents**
 
@@ -123,7 +123,7 @@ Every class is work for one client, so every task has a real reason behind it. *
 | Classes | The work for Copperleaf |
 | --- | --- |
 | 1 to 4 | Everyday jobs handed to Claude: match a week's payments to invoices, report who owes what as a sheet, memo and slides, write a summary for the bank, prepare overnight statements and reminders, share one worker safely in the team, and build the month-end report |
-| 5 and 6 | Step back: brief Amira on where AI work is going, find out why an AI got Copperleaf's payment terms wrong, turn the credit policy into one checked page, and write Amira a decision note on whether to keep delivering to a customer whose invoices are long overdue |
+| 5 and 6 | Step back: brief Amira on where AI work is going, find out why an AI got Copperleaf's payment terms wrong, turn the credit policy into one checked page, and write Rosa and Amira a decision note on whether to keep delivering to a customer whose invoices are long overdue |
 | 7 to 10 | Design Copperleaf's **Receivables Worker**, an AI that takes on part of the work every week: its Role Contract, its brief, the checks written before it runs, what it may and may not do, and one official source of Copperleaf's rules |
 | 11 | Run the worker without you: a Monday report and a payment check that run on their own, the rules for safe AI use (including a policy for the bank), and fixing a run that went wrong |
 | 12 | The capstone: prove one complete job for Copperleaf from brief to checked result, then rerun it on data you have never seen |
@@ -167,13 +167,13 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 - **In class, you do the work.** You do the step's work in your own Claude thread. The instructor shows how to check it: trace every figure and claim to Copperleaf's files, test a limit instead of trusting it, and write the checks before the run. Then you swap seats and check a classmate's work the same way.
 - **The class works through a few practice questions together.** The instructor picks homework questions that students find hard and explains the deciding clue in each.
 - **Every class ends with a commit.** Nobody leaves until their work is checked, committed and pushed in GitHub Desktop. Each finished step is tagged `step-NN-done`.
-- **The rest is done at home:** work the class didn't finish, the book's Check yourself round with a score for each domain, the step's ten practice questions without AI, the reflection in NOTES.md, and the reading for the next class.
+- **The rest is done at home:** work the class didn't finish, the book's Check yourself round with a score for each domain, the step's practice questions without AI, the reflection in NOTES.md, and the reading for the next class.
 - **Help fades as your skill grows.** In classes 1 to 6 the instructor shows the first prompt of each step. In classes 7 to 10 you adapt the prompts, in class 11 you write your own, and in classes 12 and 13 you work on your own.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/class-rhythm-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="../assets/class-rhythm-light.png">
-  <img src="../assets/class-rhythm-light.png" alt="One class: read the Learn first lessons at home; in class, do the job in Claude and learn to check it; nobody leaves until the work is checked, committed and pushed; after class, finish the work, the Check yourself round, ten practice questions without AI and the reflection. The instructor’s help fades: shown prompts in classes 1 to 6, adapted prompts in 7 to 10, your own prompts in 11, on your own in 12 and 13." width="100%">
+  <img src="../assets/class-rhythm-light.png" alt="One class: read the Learn first lessons at home; in class, do the job in Claude and learn to check it; nobody leaves until the work is checked, committed and pushed; after class, finish the work, the Check yourself round, the practice questions without AI and the reflection. The instructor’s help fades: shown prompts in classes 1 to 6, adapted prompts in 7 to 10, your own prompts in 11, on your own in 12 and 13." width="100%">
 </picture>
 
 **ChatGPT is optional, and skipped in class.** Every step ends with an optional part that repeats the job in ChatGPT. It earns no points, so class time goes to Claude only; do it at home if you want the extra practice. Where a step asks for a second AI's opinion, a fresh Claude chat that hasn't seen the work is enough.
@@ -284,7 +284,7 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 | 5. Configuration and knowledge management | 15% |
 | 6. Responsible use, data protection and governance | 17% |
 
-**Every step has ten practice questions: do them at home.** Steps 1 to 27 each end with ten scenario questions in this style, 270 in all. After finishing a step's work, answer all ten on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
+**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 15 scenario questions in this style, 329 in all, enough to cover what the step teaches. After finishing a step's work, answer them all on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
 
 **In class,** the instructor works through a few of the harder homework questions with the class, and you argue them out in pairs before the answer is shown. The timed sittings come later: the Basic Concepts sample exam in class 6, then in class 13 the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B.
 
@@ -364,23 +364,23 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Bootcamp:** [Step 01: Your First Whole Job](../step-01-first-whole-job) and [Step 02: One Job, Three Deliverables](../step-02-three-deliverables)
 
-**New words:** **brief**, the instructions for a whole job: the result wanted, the background, the form and the limits; **CSV file**, a spreadsheet saved as plain text; **Dr. Gilsdorf method**, improving work in small rounds toward 9.5 out of 10, where a failed check outweighs any grade; **invoice, payment, remittance**, explained in [Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes).
+**New words:** **brief**, the instructions for a whole job: the result wanted, the background, the form and the limits; **CSV file**, a spreadsheet saved as plain text; **artifact**, a live sheet, doc or deck in Claude that you keep editing; **copy**, a file saved from an artifact, which doesn't change when the artifact does; **invoice, payment, remittance**, explained in [Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes).
 
 **By the end of this class, you can:**
 
 - hand over a whole job in one brief and ask for the evidence behind each result
 - check every match and figure against the source files before anything is made from them
-- improve a memo in graded rounds, knowing that a failed check outweighs any grade
+- make a sheet, a doc and slides as artifacts, improve the doc yourself and with Claude, and save a copy of each once it is final
 
-**Deliverables:** `payment-matches.csv`, `summary-for-rosa.md` and `my-checks.md` (step 1); `figures.csv`, `aged-receivables.xlsx`, `overdue-memo.docx`, `monday-slides.pptx`, `memo-rounds.md` and `my-checks.md` (step 2).
+**Deliverables:** `payment-matches.csv`, `summary-for-rosa.md` and `my-checks.md` (step 1); `figures.csv`, the sheet, memo and slides artifacts with their copies `aged-receivables.xlsx`, `overdue-memo.docx` and `monday-slides.pptx`, and `my-checks.md` (step 2).
 
-**Description:** You open Copperleaf's payments and invoices yourself before asking anything, do two short warm-ups, then hand over the week's payment matching in one brief and ask for the evidence behind each match. In step 2 you settle and check the figures before any file is made, then improve the memo in graded rounds toward 9.5 out of 10. The checking you learn: trace each match and figure to the source files, and open every file the job made.
+**Description:** You open Copperleaf's payments and invoices yourself before asking anything, do two short warm-ups, then hand over the week's payment matching in one brief and ask for the evidence behind each match. In step 2 you settle and check the figures before anything is made, make the sheet, memo and slides as artifacts, improve the memo yourself and with Claude, and save a copy of each when it is final. The checking you learn: trace each match and figure to the source files, and open every file the job made.
 
 **In class:** all of step 1 (warm-up 5a, the whole job, the checks), and step 2 up to checking the figures (instructions 1 to 4).
 
-**At home:** warm-up 5b; step 2's sheet, memo rounds and slides; opening all three files and checking them.
+**At home:** warm-up 5b; step 2's sheet, memo and slides artifacts, improving the memo, saving and opening the copies, and checking them.
 
-**Claude plan:** free. Pro only for step 2's optional connector.
+**Claude plan:** free, with the sheet as a table in a doc. Pro for a real sheet with formulas and for step 2's optional connector.
 
 **Read before class 3** (at home; class 3 opens with a recall):
 
@@ -393,21 +393,21 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Bootcamp:** [Step 03: Behind the Screen](../step-03-behind-the-screen) and [Step 04: A Second Opinion and the Human Check](../step-04-second-opinion)
 
-**New words:** **instruction**, telling the AI what not to do, which it can still get wrong; **permission**, a setting that makes it unable to; **verification**, checking afterwards that it didn't; **scheduled task**, a job Claude runs at a set time without you; **second opinion**, a review by an AI that hasn't seen the first one's grades.
+**New words:** **instruction**, telling the AI what not to do, which it can still get wrong; **permission**, a setting that makes it unable to; **verification**, checking afterwards that it didn't; **scheduled task**, a job Claude runs at a set time without you; **second opinion**, a review by an AI that hasn't seen the first one's grades; **Dr. Gilsdorf method**, improving work in small rounds toward 9.5 out of 10, then a second AI's review, where a failed check outweighs any grade.
 
 **By the end of this class, you can:**
 
 - say which of a project's limits are instructions and which are permissions, and test one
 - schedule a run and check its record afterwards
-- get an independent review of a memo and still check every figure yourself
+- improve a summary in graded rounds with the Dr. Gilsdorf method, get an independent review, and still check every figure yourself
 
-**Deliverables:** `desk-sheet.md`, `reminder-list-run-1.md` and `run-check.md` (step 3); `goal.md`, `rounds.md`, `bank-summary.md` and `fact-check.md` (step 4).
+**Deliverables:** `desk-sheet.md`, `reminder-list-run-1.md` and `run-check.md` (step 3); `goal.md`, `rounds.md`, `bank-summary.md`, `fact-check.md` and `bank-summary.pdf` (step 4).
 
 **Description:** You lock down what the project can reach, add a second signature, test the lock, and schedule the reminder list to run without you. Then you write the goal before Claude drafts the bank memo, get a review from a fresh chat that hasn't seen the grades, and stop after three rounds. The checking you learn: a limit is real only once tested, and a second AI's opinion doesn't replace checking the figures.
 
 **In class:** step 3 instructions 1 to 7 (the lock, the second signature, the test, the desk sheet, the schedule), and step 4's writer and reviewer threads.
 
-**At home:** check that the scheduled run fired (step 3, instruction 8); finish step 4's rounds and the fact check.
+**At home:** check that the scheduled run fired (step 3, instruction 8); finish step 4's rounds, the fact check and the bank's PDF copy.
 
 **Claude plan:** Pro for the project settings and the scheduled run. Without Pro, the run is done by hand and marked simulated.
 

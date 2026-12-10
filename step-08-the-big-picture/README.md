@@ -117,7 +117,7 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager says, "Our AI answers questions when asked, but we want it to own the weekly overdue-accounts review without anyone asking." Where is that on the ladder of interaction? *Choose one.*
 
@@ -189,10 +189,24 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 - **C.** They test unrelated skills, so learners prepare for each separately
 - **D.** CCAO-F must come first, and PCAO-F is an advanced follow-on to it
 
+**11.** The book's ladder says chatbots are prompted and agents are delegated tasks. How does it describe AI Workers and AI Workforces? *Choose one.*
+
+- **A.** AI Workers are trained, and AI Workforces are deployed
+- **B.** AI Workers are prompted, and AI Workforces are scheduled
+- **C.** AI Workers are managed, and AI Workforces are composed
+- **D.** AI Workers are supervised, and AI Workforces are automated
+
+**12.** Why does the book start with one AI Worker rather than a whole AI workforce? *Choose one.*
+
+- **A.** Managing one worker well is the foundation for coordinating a workforce
+- **B.** No product can run more than one AI Worker at a time for a company
+- **C.** One worker is always cheaper to run than several working on the same job
+- **D.** The vendors sell AI Workers only one at a time, under a single licence
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
 **1. A.** Owning ongoing work that its triggers start is a role, the top rung, and it needs the most control. A query, a message and a task are each started by a person. *Domain 4: Workflow Design and Integration. Read:* [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction)
 
@@ -213,6 +227,10 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 **9. B, C.** Client work and selling services are the book's earning routes. Waiting (A) and certificates without work (D) earn nothing on their own. *Domain 4: Workflow Design and Integration. Read:* [From Skills to Income](https://agentfactory.panaversity.org/from-skills-to-income/overview/)
 
 **10. B.** They test the same kind of foundation skills, so preparing for PCAO-F covers what CCAO-F tests. It doesn't replace it (A), they aren't unrelated (C), and it isn't a follow-on (D). *Domain 4: Workflow Design and Integration. Read:* [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/)
+
+**11. C.** Chatbots are prompted, agents are delegated tasks, AI Workers are managed and AI Workforces are composed. Training (A), prompting (B) and automation (D) describe other things, not how each rung is run. *Domain 4: Workflow Design and Integration. Read:* [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/)
+
+**12. A.** Coordinating many workers builds on managing one well, so the book starts there. The other options are claims about products and prices that the book doesn't make. *Domain 4: Workflow Design and Integration. Read:* [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/)
 
 </details>
 

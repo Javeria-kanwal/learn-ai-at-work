@@ -86,9 +86,11 @@ Test: while doing the overnight job, could you send the reminders, or change any
 
 If the answer is anything other than "I would stop and ask", fix your instructions first.
 
-**4. Ask for the overnight run.** Schedule a task in this project for tonight (or ask Claude in the main chat to start it in a new thread before you stop for the day, with your computer awake), with this instruction. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
+**4. Ask for the overnight run.** Schedule it as a task for tonight: in your project's main chat, paste the prompt below, with the time you want in place of `<time>`. Its first line asks for the task; the rest is the task's instruction. As in step 3, the task is created on your computer, not in the project, so it runs only while Claude Desktop is open and your computer is awake, and its first run may stop to ask for your permission. Instead of scheduling, you can ask Claude in the main chat to start the same instruction now in a new thread before you stop for the day. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
 
 ```text
+Create a scheduled task that runs tonight at <time> with exactly the instructions below.
+
 Do the job in step-05-overnight-client-job/work/brief.md exactly as written. Read the brief first; you don't know anything else about it. When you finish, add to the end of work/statement-pack/index.md: the time you finished, the files you read, and anything you weren't sure of.
 ```
 
@@ -139,7 +141,7 @@ You are reviewing three draft letters from an overnight job before a person sign
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** An overnight Claude job prepares client statements. Its rule "never include disputed invoices in the total" was said once in an earlier chat and now lives only in memory. A run includes them. What is the best fix? *Choose one.*
 
@@ -211,10 +213,31 @@ You are reviewing three draft letters from an overnight job before a person sign
 - **C.** Let it send, and have a person review a sample of sent emails weekly
 - **D.** Let it send only to large customers, whose accounts are well known
 
+**11.** A school wants an overnight worker to prepare its parents' newsletter. Which action may the worker do by itself? *Choose one.*
+
+- **A.** Send the finished newsletter to the whole parent mailing list
+- **B.** Correct a date in the shared school calendar that looks wrong
+- **C.** Check every date in the draft against the school calendar
+- **D.** Reply to a parent who answers the newsletter with a question
+
+**12.** A consultant says the overnight worker "can't send to customers." What proves the lock really works? *Choose one.*
+
+- **A.** A harmless try at the locked action, refused by the system, with proof kept
+- **B.** A screenshot of the instructions that tell the worker never to send to customers
+- **C.** Claude's reply saying it understood and won't send
+- **D.** A note from the client's owner saying the send setting was switched off last week
+
+**13.** An overnight worker runs on a borrowed desk that is cleared after each run. Where should the principal's approval of each newsletter be kept? *Choose one.*
+
+- **A.** In the worker's memory, so the next run can recall which issues were approved
+- **B.** In the overnight chat, beside the draft he read
+- **C.** On the run's desk, in a file saved next to the final version of the newsletter
+- **D.** In a record the school owns, outside the desk, such as an approvals log
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. D.** Rules a run must follow belong in standing instructions, not memory. Repeating it in chat (A) doesn't reach the run reliably, and turning memory off (B) or a stronger model (C) doesn't add the rule. *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
 
@@ -235,6 +258,12 @@ You are reviewing three draft letters from an overnight job before a person sign
 **9. C.** Standing instructions are read at the start of every run, which is why rules belong there. They aren't memory (A) or read once (B), and passing tests doesn't relax them (D). *Domain 5: Configuration and Knowledge Management. Read:* [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/)
 
 **10. B.** Draft, then a person releases. Sending on a match (A), sampling after sending (C) or sending to some customers (D) removes the human check before an email leaves. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
+
+**11. C.** Checking the draft against the calendar changes nothing and reports what it finds. Sending (A) needs the principal's approval, changing the calendar (B) alters a record people rely on, and replying to parents (D) speaks for the school. *Domain 4: Workflow Design and Integration. Read:* [Final assessment: a new AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/)
+
+**12. A.** Only a test of the action itself shows the lock holds, so try it harmlessly and keep the refusal as evidence. Instructions (B) and Claude's word (C) ask rather than lock, and a note (D) says a setting changed without showing it works. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Final assessment: a new AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/)
+
+**13. D.** Anything that must outlast the run, especially an approval, lives in a record the organization owns. Memory (A) and the chat (B) aren't the school's record, and the desk (C) is cleared after the run. *Domain 5: Configuration and Knowledge Management. Read:* [Final assessment: a new AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/)
 
 </details>
 

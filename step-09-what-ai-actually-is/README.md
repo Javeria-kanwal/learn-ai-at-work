@@ -121,7 +121,7 @@ Do instructions 2 to 8 in ChatGPT as well, in new chats outside your project, wi
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude states a regulation's effective date with great confidence, with no source. What does that confidence tell you? *Choose one.*
 
@@ -193,10 +193,31 @@ Do instructions 2 to 8 in ChatGPT as well, in new chats outside your project, wi
 - **C.** It remembers every earlier chat: tools save the conversation
 - **D.** It no longer needs checking, as long as each tool result is shown
 
+**11.** Claude gives a date, the user replies "Are you sure? I think it was 2025," and Claude changes its answer. What does this show? *Choose one.*
+
+- **A.** The second answer is more reliable, because Claude has corrected itself after a nudge
+- **B.** Models tend to agree with the asker, so check a source, not the new answer
+- **C.** Claude searched again, so the new date comes from a newer source
+- **D.** The first answer was a typing slip that the user's question caught
+
+**12.** A user starts a new chat, and Claude doesn't know what they agreed yesterday. Why? *Choose one.*
+
+- **A.** The model was retrained overnight and lost what it learned in the chat
+- **B.** Memory deleted the chat, because it was longer than memory can hold
+- **C.** Yesterday's chat ran past the model's cutoff date, so it was dropped
+- **D.** Each new chat starts a fresh context unless the facts are given again
+
+**13.** Claude answers a policy question wrongly. The user attaches the current policy and asks again, and the answer is right. What changed? *Choose one.*
+
+- **A.** The answer now comes from the document in its context, not its training
+- **B.** The second question was worded more clearly, so it understood what was asked
+- **C.** Attaching a file switches Claude to a more capable model for the reply
+- **D.** Claude remembered the mistake and avoided repeating it the second time
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. A.** Confidence is not evidence: the model writes in the same sure style whether it knows or is guessing. Without a cited source you can't tell where it came from (B), models don't reliably hedge (C), and training data can be wrong or out of date even before the cutoff (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
@@ -217,6 +238,12 @@ Do instructions 2 to 8 in ChatGPT as well, in new chats outside your project, wi
 **9. C.** Accuracy comes from sources, tools and checks, not a request. Capitals (A), more rules (B) or a persona (D) are still requests. *Domain 1: Task Definition and Prompting. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
 
 **10. B.** Tools turn a predictor into something that does checkable work, but it can still err (A, D). Tools don't give it memory of every chat (C). *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/)
+
+**11. B.** Models tend to agree with the person asking (sycophancy), so a changed answer under pressure is no evidence either way: check a source. Nothing shows a correction (A) or a search (C), and a slip (D) is a guess. *Domain 2: Output Evaluation and Quality Control. Read:* [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/)
+
+**12. D.** The model works from its training and its context window, and a new chat starts a new context; put what it needs in the chat, a project or memory. Chats don't retrain the model (A), memory doesn't delete chats (B), and the cutoff (C) is about training data. *Domain 3: Capability, Model, and Context Selection. Read:* [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/)
+
+**13. A.** Putting the source in front of the model moves the answer from what it learned in training to what it can read now. The wording (B) didn't change, attaching a file doesn't switch models (C), and it didn't learn from the mistake (D). *Domain 3: Capability, Model, and Context Selection. Read:* [Lab 0.1: Where the answer comes from](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/lab/)
 
 </details>
 

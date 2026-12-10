@@ -104,7 +104,7 @@ For each job: the trigger, the inputs (the brief, the KSoR concepts, and the cas
 
 **4. Write each job's checks first.** Add a short review contract to the end of each job sheet (what is checked, evidence, success, what stops it), and commit the two job sheets and the case file on their own (`step-21: job sheets and checks, before the runs`).
 
-**5. Set up and run the Monday report.** Set it up as a scheduled task ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) shows where), following [9.5](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/both-ai-vendors/), with an instruction that points to `work/jobs/monday-report.md`. Run it once (use **Run now** if the app offers it, or wait for the time). Save the result in `work/runs/monday-report/`, and review it against its checks.
+**5. Set up and run the Monday report.** Set it up as a scheduled task ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) shows where), following [9.5](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/both-ai-vendors/), with an instruction that points to `work/jobs/monday-report.md`. As in step 3, the task is created on your computer, not in the project: it runs only while Claude Desktop is open and your computer is awake, and its first run may stop to ask for your permission, so check what it asks before you allow it. Run it once (use **Run now** if the app offers it, or wait for the time). Save the result in `work/runs/monday-report/`, and review it against its checks.
 
 **6. Trigger the payment check.** Create `work/inbox/payments-2026-11-03.csv` with this content (a payment that arrived on Tuesday), using any text editor or by asking Claude:
 
@@ -169,7 +169,7 @@ In step-21-recurring-work/work/role-contract.md, add both jobs under Triggers an
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team wants a worker to check new payments every time one arrives, rather than each Monday. What kind of trigger is this? *Choose one.*
 
@@ -241,10 +241,31 @@ In step-21-recurring-work/work/role-contract.md, add both jobs under Triggers an
 - **C.** A spreadsheet artifact filled in from the model's own knowledge
 - **D.** A scheduled task that checks the competitors' prices each week
 
+**11.** Which description of a weekly report job is best for the people who rely on it? *Choose one.*
+
+- **A.** "It's fully automated and hands-free, so nobody needs to touch it now"
+- **B.** "Mondays at 7 it drafts the report and never sends; Maria reviews it"
+- **C.** "It only drafts, so please keep doing the whole review yourself by hand"
+- **D.** "It runs by itself and checks its own work, so you can trust the result"
+
+**12.** A recurring job is being handed to a new owner. Which handover is complete enough? *Choose one.*
+
+- **A.** Their name as owner, where the setup lives, the checks, a run watched together
+- **B.** A copy of the instructions emailed to them, and a promise of help if needed
+- **C.** Access to the folder, so they can work out the job from its files over time
+- **D.** The last month's outputs, so they can see what good results look like for it
+
+**13.** A Thursday job writes a note for the payment run. How should the team know if a run fails? *Choose one.*
+
+- **A.** The job emails an error message whenever one of its steps goes wrong
+- **B.** The worker adds a line to its own note saying the run went as planned
+- **C.** A person looks for the note at a set time, and reviews by hand if it is missing
+- **D.** The team waits until a payment goes wrong, and then traces the error back to the job
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. B.** Started by something happening is event-triggered; started by the clock is scheduled (A). A manually started run (C) needs a person, and "continuously running" (D) isn't a kind of trigger. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
 
@@ -265,6 +286,12 @@ In step-21-recurring-work/work/role-contract.md, add both jobs under Triggers an
 **9. D.** In a shared room, the knowledge owner approves before the change. A skips the owner, B asks for approval only after the change is made, and C hands the decision to the model. *Domain 5: Configuration and Knowledge Management. Read:* [9.6 The worker in a shared room](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/shared-room/)
 
 **10. A.** A research job needs search, citations and a place to keep the work. A plain chat (B) and the model's knowledge (C) don't cite current sources, and a schedule (D) isn't needed for a one-off. *Domain 3: Capability, Model, and Context Selection. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
+
+**11. B.** Say what runs and when, what it never does, and who still checks, by name. "Fully automated" (A) and "checks its own work" (D) promise more than the design does, and "it only drafts" (C) undersells it, so people redo work it already does. *Domain 4: Workflow Design and Integration. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
+
+**12. A.** A workflow outlasts its builder only if the next owner gets the essentials: their name as owner, where the instructions and knowledge live, what each run reads and makes, the checks and who does them, how to tell it failed, and one run watched together. B, C and D each give only part of that. *Domain 4: Workflow Design and Integration. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
+
+**13. C.** A failure check has to sit outside the run, because a run that fails quietly may send nothing at all. An error email (A) and the worker's own line (B) depend on the run working, and waiting for a wrong payment (D) is too late. *Domain 4: Workflow Design and Integration. Read:* [9.4 Explain what runs, and who still checks](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/explaining-value-and-limits/)
 
 </details>
 

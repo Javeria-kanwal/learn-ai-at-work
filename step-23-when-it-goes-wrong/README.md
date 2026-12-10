@@ -19,6 +19,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/): the fix and the rerun.
 - [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/): reading a run's record in each app.
 - [Lab 11: where each failure lives](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/lab/): the book's version of this step. The Copperleaf version below replaces it.
+- [Automating Repeatable Processes with AI](https://agentfactory.panaversity.org/automating-repeatable-processes/overview/) (optional, for the transfer challenge): a case study of the same method carried outside receivables, into a team process with named gates, a ladder from manual to automated work, and a playbook you can follow.
 - [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
@@ -174,7 +175,7 @@ Commit the brief and review contract in GitHub Desktop before you run it, as you
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A recurring worker sent customers reminders with the wrong payment terms. What should the owner do first? *Choose one.*
 
@@ -246,10 +247,17 @@ Commit the brief and review contract in GitHub Desktop before you run it, as you
 - **C.** The worker reports high confidence in it
 - **D.** A check of the output against the sources
 
+**11.** A weekly job reported "done" every week, but it had quietly skipped a missing input file for a month. What change stops this from hiding again? *Choose one.*
+
+- **A.** Run the job twice each week, so one of the runs is likely to see the file
+- **B.** Make every run state what it checked and what it couldn't, in its output
+- **C.** Ask the worker to be more careful with missing files in its instructions
+- **D.** Switch the job to a more capable model that notices missing inputs itself
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
 **1. D.** Stop first and hold the output, then read the record (C) before changing anything. Fixing the brief (A) or rerunning (B) comes after stopping, and may hide the cause. *Domain 4: Workflow Design and Integration. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
@@ -270,6 +278,8 @@ Commit the brief and review contract in GitHub Desktop before you run it, as you
 **9. A.** Change the setup so it can't recur. Renaming (B), a chat note (C) and a reminder to people (D) leave the stale file in place. *Domain 5: Configuration and Knowledge Management. Read:* [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/)
 
 **10. B, D.** The record and a check against the sources show what happened. A quick, error-free finish (A) and confidence (C) are not evidence. *Domain 4: Workflow Design and Integration. Read:* [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/)
+
+**11. B.** A job that says what it checked, and what it could not, turns a quiet failure into a visible one. Running twice (A) doesn't report anything, a request for care (C) is an instruction, not evidence, and a stronger model (D) fixes none of the reporting. *Domain 2: Output Evaluation and Quality Control. Read:* [11.1 Stop, read the record, and check it worked](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/stop-first/)
 
 </details>
 

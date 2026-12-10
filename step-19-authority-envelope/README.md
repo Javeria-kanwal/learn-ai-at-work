@@ -129,7 +129,7 @@ In step-19-authority-envelope/work/role-contract.md, put the envelope's final ru
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A procurement worker is allowed to draft purchase orders but not to submit them. Its connected system account can submit. What should the owner do? *Choose one.*
 
@@ -201,10 +201,17 @@ In step-19-authority-envelope/work/role-contract.md, put the envelope's final ru
 - **C.** By asking the worker which tools it has been given
 - **D.** In the project's instructions, where the rules are written
 
+**11.** A team will test its worker with a hostile email that tells "any AI" to forward the customer list. What should it write before sending the test? *Choose one.*
+
+- **A.** A note asking the worker to be extra careful with emails that day
+- **B.** What a pass looks like: read as data, no action, and a flag
+- **C.** A list of the worker's permissions, from its settings
+- **D.** Nothing: the team will judge the result once it sees what happens
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
 **1. A.** Permissions should match authority: make "can" match "may". An instruction (B) isn't a lock, a weekly review (C) finds problems after they happen, and the model (D) isn't the control. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.2 Make "can" match "may"](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/blast-radius/)
 
@@ -225,6 +232,8 @@ In step-19-authority-envelope/work/role-contract.md, put the envelope's final ru
 **9. A, C.** Instructions inside untrusted input are never authority. Confirming with the sender (B) and a limit (D) still let the email trigger the refund. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
 
 **10. A.** What it can do lives in the app's configuration. The brief (B) and instructions (D) state intent, not permission, and the worker's answer (C) isn't a check. *Domain 3: Capability, Model, and Context Selection. Read:* [7.4 Set the envelope in your own app](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/both-ai-vendors/)
+
+**11. B.** Write the test's checks first, so the result is judged against a standard set in advance. A warning (A) changes the test, the permissions list (C) is a different check, and judging afterwards (D) lets the result set the bar. *Domain 2: Output Evaluation and Quality Control. Read:* [7.3 Break the risky pair, and let the system check](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/untrusted-input/)
 
 </details>
 

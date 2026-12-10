@@ -129,7 +129,7 @@ Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the remind
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager delegates a vendor comparison and then checks in every ten minutes, rewriting each partial result. Which failure is this? *Choose one.*
 
@@ -201,10 +201,31 @@ Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the remind
 - **C.** The worker checks its own report against the source first
 - **D.** A person reviews the evidence before the report is used
 
+**11.** A reconciliation task has run without errors every week for months. How does its 10-80-10 rhythm change? *Choose one.*
+
+- **A.** The person's two ends can be dropped, since the task has proven itself
+- **B.** The worker takes over the final 10 percent and approves its own results
+- **C.** The numbers become a timesheet: ten minutes, eighty minutes, ten minutes
+- **D.** The ends take less time, but the same person still owns both of them
+
+**12.** A Standing worker starts runs at 3 a.m. whenever invoices arrive. How does its owner do the final 10 percent? *Choose one.*
+
+- **A.** By waking for each run and reading its result before the run finishes
+- **B.** Through an approval queue, flags read at a set time, and spot checks
+- **C.** By letting the worker approve its own work when no person is awake
+- **D.** By rereading the standing instructions after every run the worker makes
+
+**13.** Where should a team write down who reads a worker's flags, and when? *Choose one.*
+
+- **A.** On the Owner line of the worker's Role Contract
+- **B.** In the worker's memory, so it can remind people
+- **C.** In a weekly chat message to the team's channel
+- **D.** In the model's settings, beside the effort level
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. B.** In the middle 80 percent, watch only for a reason to stop; constant rewriting is micromanaging. The brief (A) and the review (C) aren't the problem here, and nothing points to the model (D). *Domain 4: Workflow Design and Integration. Read:* [3.6 The three failures](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-failures/)
 
@@ -225,6 +246,12 @@ Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the remind
 **9. B.** The same rhythm works for a task, a worker and a company. The others leave out one of the three scales. *Domain 4: Workflow Design and Integration. Read:* [3.5 Three scales: a task, a worker, a company](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/three-scales/)
 
 **10. D.** Scheduling doesn't remove the final 10 percent. Using it as is (A) skips the review, rewriting the instructions (B) isn't a review, and the worker checking itself, even against the source (C), isn't independent. *Domain 4: Workflow Design and Integration. Read:* [3.7 Schedule the rhythm in your own app](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/both-ai-vendors/)
+
+**11. D.** The numbers are a shape, not a timesheet: setup and review shrink as trust grows, but the person who owns each end stays the same. Dropping the ends (A) or handing over the review (B) removes the human gate, and minutes (C) misread the rule. *Domain 4: Workflow Design and Integration. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
+
+**12. B.** For a worker that never stops, the final 10 percent happens at times you choose: a queue for anything it may only prepare, flags for anything unusual, and spot checks on a sample. Waking for each run (A) doesn't scale, self-approval (C) removes the gate, and rereading instructions (D) checks the setup, not the work. *Domain 4: Workflow Design and Integration. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
+
+**13. A.** Who reads the flags, and when, is part of owning the worker, so it goes on the Owner line of the Role Contract. Memory (B), a chat message (C) and model settings (D) aren't where the worker's ownership is defined. *Domain 5: Configuration and Knowledge Management. Read:* [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/)
 
 </details>
 

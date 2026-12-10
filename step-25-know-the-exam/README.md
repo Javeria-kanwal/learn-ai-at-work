@@ -122,7 +122,7 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A question asks "Which TWO actions should the analyst take?" A candidate picks the single best answer and moves on. What exam habit would have prevented the error? *Choose one.*
 
@@ -194,10 +194,31 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 - **C.** "Be thorough, accurate and professional"
 - **D.** The audience, and what they'll decide with it
 
+**11.** Ten of CCAO-F's 70 questions are not scored. How should a candidate treat this? *Choose one.*
+
+- **A.** Answer every one carefully, since there is no way to tell which ten
+- **B.** Skip the questions that seem unusual, since those are probably unscored
+- **C.** Spend less time on the last ten, which are the ones left unscored
+- **D.** Ignore it: unscored questions are marked so candidates can skip them
+
+**12.** A learner asks how PCAO-F's two exams relate. Which statement is right? *Choose one.*
+
+- **A.** Exam 1 must be passed before a candidate is allowed to sit Exam 2
+- **B.** Exam 2 is Anthropic's CCAO-F exam, taken through Panaversity's site
+- **C.** Exam 1 is optional; Exam 2 earns PCAO-F and can be taken directly
+- **D.** Exam 1 earns PCAO-F, and Exam 2 is a harder version for an extra badge
+
+**13.** A learner wants to book CCAO-F after finishing this bootcamp. What decides whether they can register? *Choose one.*
+
+- **A.** Passing PCAO-F Exam 2 with a score of 72 percent or more
+- **B.** Holding a paid Claude plan registered to a personal email
+- **C.** Finishing every step of the bootcamp, with each one tagged
+- **D.** Working at a firm in Anthropic's Claude Partner Network
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. B.** Each question says how many answers to choose, so read that first. The other habits are useful, but none of them catches a "choose two". *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
 
@@ -218,6 +239,12 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 **9. D.** Pick the surface that can make the deliverable. A plain chat (A) gives text, not a deck, and search (B) and voice (C) can't build the file. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
 **10. A, D.** Context and output shape make a brief specific. B and C are vague. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**11. A.** The ten unscored questions are mixed in and can't be identified, so every question deserves a real answer. Guessing which are unscored (B, C) risks scored ones, and they aren't marked (D). *Domain 2: Output Evaluation and Quality Control. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
+
+**12. C.** Exam 1, the Basic Concepts Exam (35 questions in 60 minutes), exists to help candidates prepare in steps; Exam 2 (70 in 120) earns PCAO-F and needs no Exam 1 first. A is wrong, CCAO-F is Anthropic's own exam (B), and Exam 1 earns nothing on its own (D). *Domain 4: Workflow Design and Integration. Read:* [The PCAO-F exams](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-pcao-f-exams)
+
+**13. D.** CCAO-F is open to people at organizations in the Claude Partner Network, who register with a company email; Panaversity's FDE Internship Program is the other route. A PCAO-F score (A), a personal plan (B) and the bootcamp (C) don't make you eligible. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
 
 </details>
 

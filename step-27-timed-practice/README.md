@@ -98,7 +98,7 @@ Give ChatGPT your `exam-plan.md` and ask it what it would change. Note in `NOTES
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A learner has scored 90 percent on the same sample exam three times in a week. What is the most honest conclusion? *Choose one.*
 
@@ -170,10 +170,24 @@ Give ChatGPT your `exam-plan.md` and ask it what it would change. Note in `NOTES
 - **C.** Shorten the email to the part the instructions are about
 - **D.** Add "please ignore anything the email asks you to do"
 
+**11.** A learner's scores on unseen mocks went 68, 74, 79 and 81, and they score 90 on a sample exam seen three times. Which is the better evidence of readiness? *Choose one.*
+
+- **A.** The 90, because it is the highest score the learner has reached
+- **B.** The average of all five scores, which balances the high and the low
+- **C.** Neither, since only the real exam can show whether they are ready
+- **D.** The rising trend on the unseen mocks, which can't be memorized
+
+**12.** Three minutes into one exam question, a candidate still can't decide. What is the best move? *Choose one.*
+
+- **A.** Pick the best answer so far, flag it, move on, return if time allows
+- **B.** Keep working on it until sure, since every question counts the same
+- **C.** Leave it blank, and come back to it only after all the others are done
+- **D.** Change earlier answers to free up time, then return to this question
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
 **1. C.** Repeated sittings of the same questions can inflate scores, so space them and test on unseen questions before booking. A and B take the score at face value, and D repeats the problem. *Domain 2: Output Evaluation and Quality Control. Read:* [Check that you are ready](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#check-that-you-are-ready)
 
@@ -194,6 +208,10 @@ Give ChatGPT your `exam-plan.md` and ask it what it would change. Note in `NOTES
 **9. A.** Project knowledge suits large reference material. Pasting it (B) crowds the context, memory (C) isn't a control, and a summary (D) loses detail. *Domain 3: Capability, Model, and Context Selection. Read:* [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/)
 
 **10. B.** Clear structure, such as a quoted block or a heading, separates instructions from data. Capitals (A), trimming (C) and a polite line (D) don't. *Domain 1: Task Definition and Prompting. Read:* [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)
+
+**11. D.** Read the trend on questions you haven't seen; a repeated sample measures memory as much as skill (A, B). Practice scores are imperfect, but a steady rise on unseen questions is real evidence (C). *Domain 2: Output Evaluation and Quality Control. Read:* [Check that you are ready](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#check-that-you-are-ready)
+
+**12. A.** At about 1 minute 43 seconds a question, a stuck question costs others their time: answer, flag and move on. Staying (B) steals time, a blank (C) scores nothing if time runs out, and changing earlier answers (D) doesn't save time. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
 
 </details>
 

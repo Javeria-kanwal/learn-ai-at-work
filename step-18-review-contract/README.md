@@ -137,7 +137,7 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager receives a worker's sales forecast that looks polished and cites no sources. What is the first warning sign? *Choose one.*
 
@@ -209,10 +209,31 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 - **C.** So the worker can grade its own result against the checks
 - **D.** Because the checks then don't need a person to run them
 
+**11.** A worker's summary says "Register updated for three invoices." What should the reviewer do before counting them as done? *Choose one.*
+
+- **A.** Accept it: the summary comes from the worker's own record of what it did
+- **B.** Ask the worker to confirm each of the three updates went through properly
+- **C.** Open the register: only changes shown there are done; others aren't
+- **D.** Count them as done if the run finished with no errors
+
+**12.** One checked result goes out as a memo for the manager, a note for the clerk and a file for another system. How can the team catch a fact that changed between them? *Choose one.*
+
+- **A.** Compare the versions in a small table, a row for each fact
+- **B.** Have the worker write each version again from the same notes
+- **C.** Read the memo closely, since the other two copy its figures
+- **D.** Send all three and fix any difference the readers point out
+
+**13.** A team wants a second AI worker to review the first one's reports. What role should it have? *Choose one.*
+
+- **A.** It can replace the person's review, since it checks faster and wider
+- **B.** It should sign off reports where it finds no problems
+- **C.** It should not be used, because two workers make the same mistakes
+- **D.** It can search widely; the person who signs checks each issue
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. D.** A claim that cites nothing can't be traced, so trace every claim to its source. Length (A), timing (B) and neatness (C) aren't warnings in themselves. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
@@ -233,6 +254,12 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 **9. B.** A named fix the worker can make itself is requires revision. Human correction (A) is for what only a person can supply, and the draft isn't ready (C) or worth rejecting (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
 **10. A.** Checks agreed first can't be bent to fit the output. Speed (B) isn't the point, and the checks still need an independent reviewer (C) and a person (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+
+**11. C.** An action can be proposed (left for a person), attempted (tried, perhaps refused) or confirmed (shown in the other system); only confirmed counts. The summary (A), the worker's word (B) and "no errors" (D) don't show the change happened. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+
+**12. A.** An audience check compares the readers' versions fact by fact, because short versions drift. Rewriting (B) can drift again, checking one version (C) misses the others, and waiting for readers (D) lets a wrong fact be acted on. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+
+**13. D.** A second worker finds possible problems fast, but it can miss things, invent problems and flag honest abstentions, so the person who signs checks each finding. It can't replace (A) or sign for (B) the person, and refusing it outright (C) wastes a useful search. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
 
 </details>
 
