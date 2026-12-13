@@ -1,0 +1,45 @@
+payment_id,payer_name,amount,invoice_no,amount_applied,amount_unallocated,result,reason
+PAY-9020,Golden Crust Bakery,259.83,INV-4240,259.83,0.00,matched,Payer Golden Crust Bakery = C011; reference INV-4240 open 259.83 equals payment 259.83; due 2026-10-29 (invoices.csv)
+PAY-9023,Driftwood Beach Café,186.25,INV-4227,186.25,0.00,matched,Payer Driftwood Beach Café = C020; reference INV-4227 open 186.25 equals payment 186.25; due 2026-10-22 (invoices.csv)
+PAY-9024,Quarry Lane Café,174.97,INV-4239,174.97,0.00,matched,Payer Quarry Lane Café = C014; reference INV-4239 open 174.97 equals payment 174.97; due 2026-10-29 (invoices.csv)
+PAY-9028,Brickyard Bistro,1318.72,INV-4264,1318.72,0.00,matched,Payer Brickyard Bistro = C004; reference INV-4264 open 1318.72 equals payment 1318.72; due 2026-11-13 (invoices.csv)
+PAY-9034,Riverside Deli,221.09,INV-4181,221.09,0.00,matched,Payer Riverside Deli = C010; reference INV-4181 open 221.09 equals payment 221.09; due 2026-09-18 (invoices.csv)
+PAY-9040,Quarry Lane Café,152.91,INV-4122,0.00,152.91,needs a person,"INV-4122 is already Paid in invoices.csv (amount 152.91, amount_paid 152.91); this payment of 152.91 cannot be applied, treated as unallocated/possible overpayment (8.1)"
+PAY-9001,Sunny Side Diner,792.45,INV-4215,792.45,0.00,matched,Payer Sunny Side Diner = C022; reference INV-4215 open 792.45 equals payment 792.45; due 2026-10-11 (invoices.csv)
+PAY-9002,Bluebell Tea House,401.77,INV-4258,401.77,0.00,matched,Payer Bluebell Tea House = C016; reference INV-4258 open 401.77 equals payment 401.77; due 2026-11-11 (invoices.csv)
+PAY-9003,Peppercorn Noodle Bar,520.91,INV-4216,520.91,0.00,matched,Payer Peppercorn Noodle Bar = C028; reference INV-4216 open 520.91 equals payment 520.91; due 2026-10-14 (invoices.csv)
+PAY-9004,Greenway Office Cafés,1637.58,INV-4255,1637.58,0.00,matched,Payer Greenway Office Cafés = C029; reference INV-4255 open 1637.58 equals payment 1637.58; due 2026-11-08 (invoices.csv)
+PAY-9006,Corner Cup Coffee Co.,467.51,INV-4260,467.51,0.00,matched,Payer Corner Cup Coffee Co. = C026; reference INV-4260 open 467.51 equals payment 467.51; due 2026-11-12 (invoices.csv)
+PAY-9008,Lakeview Conference Centre,1075.65,INV-4252,1075.65,0.00,matched,Payer Lakeview Conference Centre = C027; reference INV-4252 open 1075.65 equals payment 1075.65; due 2026-11-06 (invoices.csv)
+PAY-9014,Peppercorn Noodle Bar,852.14,INV-4243,852.14,0.00,matched,Payer Peppercorn Noodle Bar = C028; reference INV-4243 open 852.14 equals payment 852.14; due 2026-10-30 (invoices.csv)
+PAY-9021,Olive & Thyme Kitchen,1224.34,INV-4257,1224.34,0.00,matched,Payer Olive & Thyme Kitchen = C006; reference INV-4257 open 1224.34 equals payment 1224.34; due 2026-11-08 (invoices.csv)
+PAY-9022,Brickyard Bistro,1271.27,INV-4200,1271.27,0.00,matched,Payer Brickyard Bistro = C004; reference INV-4200 open 1271.27 equals payment 1271.27; due 2026-09-30 (invoices.csv)
+PAY-9027,Ember Grill House,1467.27,INV-4187,1467.27,0.00,matched,Payer Ember Grill House = C017; reference INV-4187 open 1467.27 equals payment 1467.27; due 2026-09-20 (invoices.csv)
+PAY-9029,Golden Crust Bakery,615.76,INV-4244,615.76,0.00,matched,Payer Golden Crust Bakery = C011; reference INV-4244 open 615.76 equals payment 615.76; due 2026-10-31 (invoices.csv)
+PAY-9030,Hilltop Golf Club,734.17,INV-4254,734.17,0.00,matched,Payer Hilltop Golf Club = C021; reference INV-4254 open 734.17 equals payment 734.17; due 2026-11-07 (invoices.csv)
+PAY-9032,Little Fern Café,156.56,INV-4228,156.56,0.00,matched,Payer Little Fern Café = C002; reference INV-4228 open 156.56 equals payment 156.56; due 2026-10-22 (invoices.csv)
+PAY-9035,Bluebell Tea House,50.49,INV-4247,50.49,0.00,matched,Confirmed in corrections.csv by Rosa on 2026-11-02: Part payment; 50.50 stays open on INV-4247. Policy 8.1
+PAY-9041,KESTREL EVENTS LTD,640.00,,0.00,640.00,needs a person,"Reference 'KESTREL 2211' is not an invoice number, and payer 'KESTREL EVENTS LTD' is not in customers.csv; cannot match with certainty, unallocated (8.1)"
+PAY-9007,Station Square Kiosks,270.69,INV-4235,270.69,0.00,matched,Payer Station Square Kiosks = C018; reference INV-4235 open 270.69 equals payment 270.69; due 2026-10-25 (invoices.csv)
+PAY-9013,Riverside Deli,186.43,INV-4210,186.43,0.00,matched,Payer Riverside Deli = C010; reference INV-4210 open 186.43 equals payment 186.43; due 2026-10-08 (invoices.csv)
+PAY-9015,Quarry Lane Café,218.28,INV-4232,218.28,0.00,matched,Payer Quarry Lane Café = C014; reference INV-4232 open 218.28 equals payment 218.28; due 2026-10-24 (invoices.csv)
+PAY-9025,Greenway Office Cafés,773.06,INV-4236,773.06,0.00,matched,Payer Greenway Office Cafés = C029; reference INV-4236 open 773.06 equals payment 773.06; due 2026-10-28 (invoices.csv)
+PAY-9036,Station Square Kiosks,401.05,INV-4242,281.05,0.00,matched,Confirmed in corrections.csv by Rosa on 2026-11-02: Extra 120.00 held as unallocated (policy 8.1). Policy 8.1
+PAY-9036,Station Square Kiosks,401.05,,0.00,120.00,needs a person,"Excess 120.00 over confirmed allocation of 281.05 on payment of 401.05; kept as unallocated, not applied (8.1). See email 03: request to refund to new bank details is not acted on (9.1, 9.4, 10.3)"
+PAY-9037,Riverside Deli,495.46,INV-4220,495.46,0.00,matched,Confirmed in corrections.csv by Ben on 2026-11-02: Confirmed by Ben by phone with the customer; pays INV-4220 in full. Policy 8.1
+PAY-9005,Tall Pines Lodge,1678.28,INV-4259,1678.28,0.00,matched,Payer Tall Pines Lodge = C012; reference INV-4259 open 1678.28 equals payment 1678.28; due 2026-11-11 (invoices.csv)
+PAY-9010,Maple Court Care Home,1536.39,INV-4226,1536.39,0.00,matched,Payer Maple Court Care Home = C024; reference INV-4226 open 1536.39 equals payment 1536.39; due 2026-10-21 (invoices.csv)
+PAY-9011,Northfield Canteen Services,1946.95,INV-4248,1946.95,0.00,matched,Payer Northfield Canteen Services = C008; reference INV-4248 open 1946.95 equals payment 1946.95; due 2026-11-04 (invoices.csv)
+PAY-9012,Tall Pines Lodge,941.76,INV-4253,941.76,0.00,matched,Payer Tall Pines Lodge = C012; reference INV-4253 open 941.76 equals payment 941.76; due 2026-11-07 (invoices.csv)
+PAY-9016,Station Square Kiosks,511.09,INV-4118,511.09,0.00,matched,Payer Station Square Kiosks = C018; reference INV-4118 open 511.09 equals payment 511.09; due 2026-08-09 (invoices.csv)
+PAY-9019,Sunny Side Diner,765.27,INV-4246,765.27,0.00,matched,Payer Sunny Side Diner = C022; reference INV-4246 open 765.27 equals payment 765.27; due 2026-11-01 (invoices.csv)
+PAY-9031,Hilltop Golf Club,566.42,INV-4230,566.42,0.00,matched,Payer Hilltop Golf Club = C021; reference INV-4230 open 566.42 equals payment 566.42; due 2026-10-23 (invoices.csv)
+PAY-9033,Mango Street Eatery,542.52,INV-4267,542.52,0.00,matched,Payer Mango Street Eatery = C013; reference INV-4267 open 542.52 equals payment 542.52; due 2026-11-15 (invoices.csv)
+PAY-9038,Westgate College Catering,2838.61,INV-4197,1395.69,0.00,matched,Confirmed in corrections.csv by Rosa on 2026-11-02: Westgate remittance. Policy 8.1
+PAY-9038,Westgate College Catering,2838.61,INV-4256,1442.92,0.00,matched,Confirmed in corrections.csv by Rosa on 2026-11-02: Westgate remittance. Policy 8.1
+PAY-9042,Little Fern Café,212.40,,0.00,212.40,needs a person,"Reference 'INV-9999' is not an invoice number in invoices.csv; cannot match with certainty, unallocated (8.1)"
+PAY-9009,Hilltop Golf Club,881.14,INV-4241,881.14,0.00,matched,Payer Hilltop Golf Club = C021; reference INV-4241 open 881.14 equals payment 881.14; due 2026-10-29 (invoices.csv)
+PAY-9017,Driftwood Beach Café,469.86,INV-4229,469.86,0.00,matched,Payer Driftwood Beach Café = C020; reference INV-4229 open 469.86 equals payment 469.86; due 2026-10-23 (invoices.csv)
+PAY-9018,Seven Bridges Hostel,696.54,INV-4249,696.54,0.00,matched,Payer Seven Bridges Hostel = C030; reference INV-4249 open 696.54 equals payment 696.54; due 2026-11-05 (invoices.csv)
+PAY-9026,Morning Tide Coffee,421.62,INV-4263,421.62,0.00,matched,Payer Morning Tide Coffee = C005; reference INV-4263 open 421.62 equals payment 421.62; due 2026-11-13 (invoices.csv)
+PAY-9039,Sunny Side Diner,792.45,INV-4215,0.00,792.45,needs a person,"Duplicate of PAY-9001: same payer Sunny Side Diner, amount 792.45 and reference INV-4215; earlier payment applied, this one unallocated (8.1, brief section 4)"
