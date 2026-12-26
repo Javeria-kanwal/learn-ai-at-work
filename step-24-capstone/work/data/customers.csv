@@ -1,0 +1,7 @@
+customer_id,name,contact_role,email,account_status
+C01,Blue Lantern Cafe,Accounts Contact,accounts@bluelanterncafe.example.com,active
+C02,Blue Lantern Catering,Office Manager,office@bluelanterncatering.example.com,active
+C03,Cedar Point Hotel,Accounts Payable,payable@cedarpoint.example.com,active
+C04,Marigold Bakery,Owner,owner@marigoldbakery.example.com,active
+C05,Harbor Mint Diner,Bookkeeper,books@harbormint.example.com,active
+C06,Willow Street Grocers,Finance Lead,finance@willowstreet.example.com,on hold

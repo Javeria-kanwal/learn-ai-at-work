@@ -74,3 +74,5 @@ INV-4237, INV-4238 and INV-4245 (5, 5 and 2 days overdue) have not reached day 7
 | Date and time | Job | Input | Result | By |
 | --- | --- | --- | --- | --- |
 | 2026-11-02 | Case file created | Step 9 `test-and-approval.md`, `corrections.csv`; step 18 `summary-for-rosa.md`, `review.md`; the Authority Envelope and Role Contract | 12 open items, 5 unallocated payments (1,917.76), 6 closed | Claude, step 21 instruction 3. Not yet checked by me against the sources |
+| 2026-11-02 (run on 2026-12-24) | Monday report | `payments-week-44.csv` (42 payments, 31,367.91) | STOPPED: `work/brief.md` and `work/authority-envelope.md` are missing. No report written; no open item checked or changed | Claude |
+| 2026-11-02 (run on 2026-12-26) | Monday report | `payments-week-44.csv` (42 payments, 31,367.91) | STOPPED: `work/brief.md` and `work/authority-envelope.md` are still missing. No report written; no open item checked or changed | Claude |

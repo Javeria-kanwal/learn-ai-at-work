@@ -1,0 +1,6 @@
+payment_id,date_received,payer_name,amount,reference
+PAY-501,2026-12-29,Marigold Bakery,540.00,INV-1008
+PAY-502,2026-12-30,Willow Street Grocers,500.00,INV-1012
+PAY-503,2026-12-30,Blue Lantern,315.75,DEC STATEMENT
+PAY-504,2026-12-31,Cedar Point Hotel,760.00,INV-1007
+PAY-505,2027-01-01,Harbor Mint Diner,100.00,thank you
