@@ -1,0 +1,9 @@
+counts {'follow up': 5, 'needs a person': 6, 'paid': 2, 'disputed': 1, 'not yet due': 1}
+needs a person ['INV-1001', 'INV-1002', 'INV-1003', 'INV-1004', 'INV-1011', 'INV-1015']
+not yet due ['INV-1014']
+INV-1005 - payment-terms.md 1.4; reminder-schedule.md 2.1–2.5
+INV-1012 - payment-terms.md 1.4; reminder-schedule.md 2.1–2.5
+INV-1006 final payment-terms.md 1.4; reminder-schedule.md 2.1–2.5
+INV-1009 - payment-terms.md 1.4; reminder-schedule.md 2.1–2.5
+INV-1013 - payment-terms.md 1.4; reminder-schedule.md 2.1–2.5
+differences: none

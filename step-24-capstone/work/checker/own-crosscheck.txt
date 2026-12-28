@@ -1,0 +1,20 @@
+match PAY-501 INV-1008
+match PAY-502 INV-1012
+person PAY-503 315.75 ['C01', 'C02']
+match PAY-504 INV-1007
+person PAY-505 100.00 ['C05']
+row INV-1001 needs a person 2 420.00 reminder: none
+row INV-1002 needs a person 16 860.50 reminder: none
+row INV-1003 needs a person 5 315.75 reminder: none
+hold threshold INV-1005 47
+row INV-1005 follow up 47 2450.00 reminder: none
+row INV-1006 follow up 31 1180.25 reminder: final notice
+row INV-1009 follow up 29 675.40 reminder: none
+row INV-1010 disputed 22 1320.00 reminder: none
+row INV-1011 needs a person 8 205.60 reminder: none
+row INV-1012 follow up 44 1000.00 reminder: none
+row INV-1013 follow up 4 330.00 reminder: none
+row INV-1015 needs a person 33 290.00 reminder: none
+order ['INV-1005', 'INV-1012', 'INV-1006', 'INV-1009', 'INV-1013']
+by status {'follow up': '5635.65', 'disputed': '1320.00', 'needs a person': '3081.85', 'not yet due': '415.00', 'paid': '0.00'} sum 10452.50
+differences: none

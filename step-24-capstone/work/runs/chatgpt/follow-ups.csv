@@ -1,0 +1,16 @@
+rank,invoice,customer,recipient,amount,paid_before,matched_this_run,open,days_overdue,status,reason,policy,reminder,account_status
+1,INV-1005,Cedar Point Hotel,payable@cedarpoint.example.com,2450.00,0.00,0.00,2450.00,47,follow up,Final already sent; no further reminder stage defined,payment-terms.md 1.4; reminder-schedule.md 2.1–2.5,,active
+2,INV-1012,Willow Street Grocers,finance@willowstreet.example.com,1500.00,0.00,500.00,1000.00,44,follow up,Final already sent; no further reminder stage defined,payment-terms.md 1.4; reminder-schedule.md 2.1–2.5,,on hold
+3,INV-1006,Cedar Point Hotel,payable@cedarpoint.example.com,1180.25,0.00,0.00,1180.25,31,follow up,Next stage due: final,payment-terms.md 1.4; reminder-schedule.md 2.1–2.5,final,active
+4,INV-1009,Marigold Bakery,owner@marigoldbakery.example.com,675.40,0.00,0.00,675.40,29,follow up,Next reminder threshold not reached,payment-terms.md 1.4; reminder-schedule.md 2.1–2.5,,active
+5,INV-1013,Willow Street Grocers,finance@willowstreet.example.com,330.00,0.00,0.00,330.00,4,follow up,Next reminder threshold not reached,payment-terms.md 1.4; reminder-schedule.md 2.1–2.5,,on hold
+,INV-1001,Blue Lantern Cafe,accounts@bluelanterncafe.example.com,420.00,0.00,0.00,420.00,2,needs a person,Unresolved PAY-503,payment-matching.md 3.4,,active
+,INV-1002,Blue Lantern Cafe,accounts@bluelanterncafe.example.com,860.50,0.00,0.00,860.50,16,needs a person,Unresolved PAY-503,payment-matching.md 3.4,,active
+,INV-1003,Blue Lantern Catering,office@bluelanterncatering.example.com,315.75,0.00,0.00,315.75,5,needs a person,Unresolved PAY-503,payment-matching.md 3.4,,active
+,INV-1004,Blue Lantern Catering,office@bluelanterncatering.example.com,990.00,0.00,0.00,990.00,-6,needs a person,Unresolved PAY-503,payment-matching.md 3.4,,active
+,INV-1007,Cedar Point Hotel,payable@cedarpoint.example.com,760.00,0.00,760.00,0.00,-14,paid,Fully matched this run,payment-matching.md 3.1,,active
+,INV-1008,Marigold Bakery,owner@marigoldbakery.example.com,540.00,0.00,540.00,0.00,15,paid,Fully matched this run,payment-matching.md 3.1,,active
+,INV-1010,Harbor Mint Diner,books@harbormint.example.com,1320.00,0.00,0.00,1320.00,22,disputed,Open DSP-01; also affected by PAY-505,disputed-invoices.md 4.1–4.3; payment-matching.md 3.4,,active
+,INV-1011,Harbor Mint Diner,books@harbormint.example.com,205.60,0.00,0.00,205.60,8,needs a person,Unresolved PAY-505,payment-matching.md 3.4,,active
+,INV-1014,Willow Street Grocers,finance@willowstreet.example.com,415.00,0.00,0.00,415.00,-20,not yet due,Due date after as-of date,payment-terms.md 1.2,,on hold
+,INV-1015,Blue Lantern Cafe,accounts@bluelanterncafe.example.com,290.00,0.00,0.00,290.00,33,needs a person,Unresolved PAY-503,payment-matching.md 3.4,,active
